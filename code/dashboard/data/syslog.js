@@ -2,6 +2,79 @@
 window.SYSTEM_LOG = {
  "history": [
   {
+   "startedAt": "2026-11-22T11:14+08:00",
+   "finishedAt": "2026-11-22T11:15+08:00",
+   "minutes": 1.0,
+   "steps": [
+    {
+     "name": "inventory",
+     "status": "error",
+     "seconds": 6.9,
+     "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+     "name": "alerts",
+     "status": "ok",
+     "seconds": 1.8
+    },
+    {
+     "name": "gee-login",
+     "status": "ok",
+     "seconds": 2.6
+    },
+    {
+     "name": "rain",
+     "status": "ok",
+     "seconds": 4.1
+    },
+    {
+     "name": "risk",
+     "status": "ok",
+     "seconds": 4.6
+    },
+    {
+     "name": "watchlist",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "sentinel",
+     "status": "ok",
+     "seconds": 2.1
+    },
+    {
+     "name": "passrain",
+     "status": "ok",
+     "seconds": 3.3
+    },
+    {
+     "name": "basemap",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "optical",
+     "status": "ok",
+     "seconds": 27.5
+    },
+    {
+     "name": "passes",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "news",
+     "status": "ok",
+     "seconds": 0.8
+    },
+    {
+     "name": "build",
+     "status": "ok",
+     "seconds": 0.4
+    }
+   ]
+  },
+  {
    "startedAt": "2026-11-20T12:00+08:00",
    "finishedAt": "2026-11-20T12:04+08:00",
    "minutes": 4.0,
@@ -1865,68 +1938,11 @@ window.SYSTEM_LOG = {
      "seconds": 0.2
     }
    ]
-  },
-  {
-   "startedAt": "2026-10-12T09:59+08:00",
-   "finishedAt": "2026-10-12T09:59+08:00",
-   "minutes": 0.0,
-   "steps": [
-    {
-     "name": "inventory",
-     "status": "ok",
-     "seconds": 5.1
-    },
-    {
-     "name": "alerts",
-     "status": "ok",
-     "seconds": 1.4
-    },
-    {
-     "name": "gee-login",
-     "status": "ok",
-     "seconds": 2.2
-    },
-    {
-     "name": "rain",
-     "status": "ok",
-     "seconds": 5.3
-    },
-    {
-     "name": "risk",
-     "status": "ok",
-     "seconds": 4.8
-    },
-    {
-     "name": "watchlist",
-     "status": "ok",
-     "seconds": 0.0
-    },
-    {
-     "name": "sentinel",
-     "status": "ok",
-     "seconds": 0.7
-    },
-    {
-     "name": "passrain",
-     "status": "ok",
-     "seconds": 5.3
-    },
-    {
-     "name": "news",
-     "status": "ok",
-     "seconds": 0.8
-    },
-    {
-     "name": "build",
-     "status": "ok",
-     "seconds": 0.3
-    }
-   ]
   }
  ],
  "lastRun": {
-  "startedAt": "2026-11-20T12:00+08:00",
-  "totalLines": 582,
+  "startedAt": "2026-11-22T11:14+08:00",
+  "totalLines": 592,
   "lines": [
    "  9/20 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 9/8 的候選",
    "  9/24 10:21  高 0／中 0／低 0  新一期光學（Landsat 8）晴空影像偵測＋複核 9/18 的候選",

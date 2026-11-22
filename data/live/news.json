@@ -5651,7 +5651,181 @@
    ],
    "status": "candidate",
    "fetchedAt": "2026-11-20T12:04+08:00"
+  },
+  "0cae732370": {
+   "title": "討論牆 | 濁水流出...花蓮萬里溪堰塞湖「水位超過壩頂」 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wcWs3RTNpanlJeThQRXp3ZFhwRTF4WFVjQ19vc1RlQ3Noc1BvUzdrdmRKbjZ1cFRrU25WYjNDcUJ0WkJnQmhmcGNvNVJDX3NpdF9yYnp3bkIxU21GeFl2Tk1YWXo?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-11-18T01:28+08:00",
+   "summary": "討論牆 | 濁水流出...花蓮萬里溪堰塞湖「水位超過壩頂」 LINE TODAY",
+   "id": "0cae732370",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "7a5b327752": {
+   "title": "115年11月21日 萬里溪堰塞湖現況資訊 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUHQ2WWRiQU9PVTBHeDMwdVEyNUxmbjJMLS1BeGRid3Vld3c1X1JnajVjQThfM1JscUp3OWlWLVlySGhzclpFdGQ0ODNqSUJsNHc?oc=5",
+   "source": "蕃新聞",
+   "time": "2026-11-21T09:42+08:00",
+   "summary": "115年11月21日 萬里溪堰塞湖現況資訊 蕃新聞",
+   "id": "7a5b327752",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "13b738cca2": {
+   "title": "討論牆 | 花蓮萬里溪堰塞湖清晨已溢流！水量、壩體暫穩定 空拍畫面曝 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tWGtfSjFiTTlwNzFZQ2F4UkpRUko5OWw2Y2RfOFhXMi04UldXcktCWDdNY1Z3RmFXYzItVTFZb1hmMW84MWNvejJDWlUxcHRJcGZXNXI3WW9CTGN0MWczRC1CQXc?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-11-21T11:01+08:00",
+   "summary": "討論牆 | 花蓮萬里溪堰塞湖清晨已溢流！水量、壩體暫穩定 空拍畫面曝 LINE TODAY",
+   "id": "13b738cca2",
+   "kind": "aerial",
+   "keyword": "空拍",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "7753699973": {
+   "title": "討論牆 | 萬里溪堰塞湖水位「突破壩頂」 蓄水量飆破545萬噸 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzaklPV3VvQ1VuQ0N6SDhUbzd6TV9rS0hBbTVuc2puX2tUNDZLUnFrNkF4R3pOazVHMmlXalBxQWpCRlkzZ3oySUZLUDlJcjFzcDExcUUxSHBpMVllX0dYelRsZUo?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-11-16T23:08+08:00",
+   "summary": "討論牆 | 萬里溪堰塞湖水位「突破壩頂」 蓄水量飆破545萬噸 LINE TODAY",
+   "id": "7753699973",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "5fe9a1dafd": {
+   "title": "討論牆 | 萬里溪堰塞湖溢流時間延後 台鐵列車今18：00前全線正常行駛 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkdTJmU3hMSjBubUljWXEwZ213dG1wdjRfVUhaSkROanF4SGJLM3lRVWhzSWxUclJmc3VPa25XX1NsamFyQ2lmekVTWWtoQUNINUpqaTRlV05YUVhSd00zelo5aVo?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-11-18T14:53+08:00",
+   "summary": "討論牆 | 萬里溪堰塞湖溢流時間延後 台鐵列車今18：00前全線正常行駛 LINE TODAY",
+   "id": "5fe9a1dafd",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "df8a7169bc": {
+   "title": "討論牆 | 台鐵今全線正常行駛 萬里溪堰塞湖估傍晚達壩頂 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1SWVad1o5OE80QWNWU2lTSl8xbmNzdS0yc1AzeXdWampPLXpDVkt5QUlGbzA5Q3A3ZkVZanFYYkN2dENQRkJzLVIzdm9xczZpdzZ5anJjazByRGlLNFlZMFM5NXM?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-11-18T14:44+08:00",
+   "summary": "討論牆 | 台鐵今全線正常行駛 萬里溪堰塞湖估傍晚達壩頂 LINE TODAY",
+   "id": "df8a7169bc",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-22T11:15+08:00"
   }
  },
- "updatedAt": "2026-11-20T12:04+08:00"
+ "updatedAt": "2026-11-22T11:15+08:00"
 }

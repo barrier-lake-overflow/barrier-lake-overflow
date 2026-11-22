@@ -93619,8 +93619,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:41+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:41+08:00",
      "sensor": "Sentinel-2A",
@@ -93695,18 +93700,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 0
-    },
-    {
-     "time": "2026-10-06T10:41+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -93730,24 +93726,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -93815,6 +93805,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
@@ -101973,6 +101977,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "water",
@@ -102294,6 +102305,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "no_water",
@@ -102396,8 +102414,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:41+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:41+08:00",
      "sensor": "Sentinel-2A",
@@ -102472,18 +102495,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 1
-    },
-    {
-     "time": "2026-10-06T10:41+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -102507,24 +102521,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -102592,6 +102600,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
@@ -120952,6 +120974,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "water",
@@ -121263,6 +121292,13 @@ window.EVENT_SCENARIOS = [
       "nextRecheckOrbit": "升軌 69",
       "hindsight": [],
       "optical": [
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
        {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
@@ -121613,6 +121649,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "no_water",
@@ -121949,6 +121992,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "no_water",
@@ -122260,6 +122310,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "no_water",
@@ -122542,6 +122599,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-17T10:41+08:00",
         "sensor": "Sentinel-2A",
         "verdict": "no_water",
@@ -122643,8 +122707,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:40+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:40+08:00",
      "sensor": "Sentinel-2A",
@@ -122719,18 +122788,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 69
-    },
-    {
-     "time": "2026-10-06T10:40+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -122754,24 +122814,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -122839,6 +122893,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
@@ -123104,8 +123172,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:40+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:40+08:00",
      "sensor": "Sentinel-2A",
@@ -123180,18 +123253,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 95
-    },
-    {
-     "time": "2026-10-06T10:40+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -123215,24 +123279,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -123300,6 +123358,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
@@ -123707,8 +123779,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:40+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:40+08:00",
      "sensor": "Sentinel-2A",
@@ -123783,18 +123860,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 0
-    },
-    {
-     "time": "2026-10-06T10:40+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -123818,24 +123886,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -123903,6 +123965,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
@@ -124100,8 +124176,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-20T12:02+08:00",
+   "checkedAt": "2026-11-22T11:14+08:00",
    "scenes": [
+    {
+     "time": "2026-11-20T10:40+08:00",
+     "sensor": "Sentinel-2B",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-17T10:40+08:00",
      "sensor": "Sentinel-2A",
@@ -124176,18 +124257,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-08T10:41+08:00",
      "sensor": "Sentinel-2A",
      "clearPct": 5
-    },
-    {
-     "time": "2026-10-06T10:40+08:00",
-     "sensor": "Sentinel-2C",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-20",
-     "sensor": "Sentinel-2B"
-    },
     {
      "date": "2026-11-22",
      "sensor": "Landsat 9"
@@ -124211,24 +124283,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-05",
      "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-07",
+     "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-08",
+     "sensor": "Landsat 9"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-19",
-    "time": "18:00",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "升軌 69"
-   },
-   {
-    "date": "2026-11-20",
-    "time": null,
-    "sensor": "Sentinel-2B",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-22",
     "time": "05:51",
@@ -124296,6 +124362,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-05",
     "time": null,
     "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-07",
+    "time": null,
+    "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-08",
+    "time": null,
+    "sensor": "Landsat 9",
     "kind": "optical",
     "orbit": null
    }
