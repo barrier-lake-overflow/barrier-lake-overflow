@@ -93619,7 +93619,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:41+08:00",
@@ -93695,18 +93695,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:41+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 81
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -93734,24 +93725,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -93819,6 +93800,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -101662,7 +101657,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 1,
@@ -101878,7 +101873,7 @@ window.EVENT_SCENARIOS = [
         "reason": "下游聚落、道路圖層尚未串接"
        },
        {
-        "label": "持續 SAR 監測（下一期 11/22）",
+        "label": "持續 SAR 監測（下一期 11/28）",
         "reason": "追蹤湖面變化"
        },
        {
@@ -101972,7 +101967,7 @@ window.EVENT_SCENARIOS = [
       "recheckOrbits": [
        "降軌 105"
       ],
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -102300,7 +102295,7 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -102414,7 +102409,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:41+08:00",
@@ -102490,18 +102485,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:41+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 3
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 1
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -102529,24 +102515,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -102614,6 +102590,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -120708,7 +120698,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,
@@ -120875,7 +120865,7 @@ window.EVENT_SCENARIOS = [
         "reason": "只有光學自動偵測；雲影、濕泥、新崩塌地上的積水都可能被判成水。確認是湖就記人工查證，由值班人員決定是否派遣"
        },
        {
-        "label": "排下一期 SAR 複核（11/22）",
+        "label": "排下一期 SAR 複核（11/28）",
         "reason": "雷達也看到（或有他單位成果）時，系統才會列高優先"
        },
        {
@@ -120969,7 +120959,7 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -121543,7 +121533,7 @@ window.EVENT_SCENARIOS = [
         "reason": "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
        },
        {
-        "label": "持續 SAR 監測（下一期 11/22）",
+        "label": "持續 SAR 監測（下一期 11/28）",
         "reason": "光學確認是水再升高優先"
        },
        {
@@ -121644,7 +121634,7 @@ window.EVENT_SCENARIOS = [
       "recheckOrbits": [
        "降軌 105"
       ],
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -122305,7 +122295,7 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -122594,7 +122584,7 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/22",
+      "nextRecheck": "11/28",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
@@ -122707,7 +122697,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:40+08:00",
@@ -122783,18 +122773,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:40+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 100
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 69
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -122822,24 +122803,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -122907,6 +122878,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -123133,7 +123118,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 24 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,
@@ -123172,7 +123157,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:40+08:00",
@@ -123248,18 +123233,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:40+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 100
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 95
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -123287,24 +123263,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -123372,6 +123338,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -123748,7 +123728,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,
@@ -123779,7 +123759,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:40+08:00",
@@ -123855,18 +123835,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:40+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 0
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 0
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -123894,24 +123865,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -123979,6 +123940,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -124145,7 +124120,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 24 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,
@@ -124176,7 +124151,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-22T11:14+08:00",
+   "checkedAt": "2026-11-24T14:59+08:00",
    "scenes": [
     {
      "time": "2026-11-20T10:40+08:00",
@@ -124252,18 +124227,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-11T10:40+08:00",
      "sensor": "Sentinel-2B",
      "clearPct": 76
-    },
-    {
-     "time": "2026-10-08T10:41+08:00",
-     "sensor": "Sentinel-2A",
-     "clearPct": 5
     }
    ],
    "next": [
-    {
-     "date": "2026-11-22",
-     "sensor": "Landsat 9"
-    },
     {
      "date": "2026-11-25",
      "sensor": "Sentinel-2C"
@@ -124291,24 +124257,14 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-08",
      "sensor": "Landsat 9"
+    },
+    {
+     "date": "2026-12-10",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-22",
-    "time": "05:51",
-    "sensor": "Sentinel-1D",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
-   {
-    "date": "2026-11-22",
-    "time": null,
-    "sensor": "Landsat 9",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-25",
     "time": null,
@@ -124376,6 +124332,20 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-08",
     "time": null,
     "sensor": "Landsat 9",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-10",
+    "time": "05:51",
+    "sensor": "Sentinel-1C",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-10",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -124527,7 +124497,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 24 天",
-    "nextPass": "11/22",
+    "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,

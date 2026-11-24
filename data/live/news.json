@@ -5825,7 +5825,149 @@
    ],
    "status": "candidate",
    "fetchedAt": "2026-11-22T11:15+08:00"
+  },
+  "bd5b3ea6cb": {
+   "title": "行政院致贈感謝狀肯定慈濟堰塞湖救災 證嚴法師：「救災需要大家一起投入」 - 今傳媒 JNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mV1NjeE5SSmRzYnRIcUYxbWlLSzk0bWxwcFVUMUZ0SUxOYXFhTEVUeENrU05taTFyekhRVHVyUk9BUWVyNmpfMWxoc2ptYVBYYUgyR2c3RVh1d9IBWkFVX3lxTE5mV1NjeE5SSmRzYnRIcUYxbWlLSzk0bWxwcFVUMUZ0SUxOYXFhTEVUeENrU05taTFyekhRVHVyUk9BUWVyNmpfMWxoc2ptYVBYYUgyR2c3RVh1dw?oc=5",
+   "source": "今傳媒 JNEWS",
+   "time": "2026-11-24T13:15+08:00",
+   "summary": "行政院致贈感謝狀肯定慈濟堰塞湖救災 證嚴法師：「救災需要大家一起投入」 今傳媒 JNEWS",
+   "id": "bd5b3ea6cb",
+   "kind": "official",
+   "keyword": "",
+   "matches": [],
+   "status": "unmatched",
+   "fetchedAt": "2026-11-24T14:59+08:00"
+  },
+  "b6d1e7022d": {
+   "title": "11月18日萬里溪堰塞湖現況 水位1,086.12公尺維持紅色警戒 - 報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNek9abklhaGRmX3h1R2Ntd1JnTTNlelp1VW95NVp4Q3loS0NMa1lFNF81YzEtcllPWlM2dVEzVDZtUC01V2FFV1REUXFNT0lyOHFybHZZQUMzbm1HUkd3WTR4cXExYXl3UnJGLUs4X0JZTDJrRHB2WDFQa04waFpzMFdfR1ZBeEpnWHk2TE5STU9pbzJjY2l5bkhaS2UzNzhheHpiV0dJZTlyRkdza0phZzZjWHBvOFVVdFpZaXhseDFYWmJURlVjTVJNSE5PS2Y2RUc0TmphOS1WNHd0RkxGaVpPWW13ZGZ0SmxoMmNxU3NtdEV3clMtWF9kSm5yRTItNjZYbGs2YWxTeWoxbU5QU2RrcFZqd1FSX1BoSFFRcTM5SHp3SGRIRjVHbXZINWYtMVl2U2RZcmY4MnlxYWkyUXNLcF9qNFVRSlJ1Qm9uOGRvbnZYOVJSUVhNWFMtZw?oc=5",
+   "source": "報新聞 Mega News",
+   "time": "2026-11-20T01:35+08:00",
+   "summary": "11月18日萬里溪堰塞湖現況 水位1,086.12公尺維持紅色警戒 報新聞 Mega News",
+   "id": "b6d1e7022d",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-24T14:59+08:00"
+  },
+  "fe45ba3c07": {
+   "title": "萬里溪堰塞湖11月24日現況 水位1086.03公尺維持紅色警戒 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92azRoYkhtSWZrQWltN192d2pKWUxlZGcwYUQxd2NZNjU3Z0Nhc3JWV0JSWUNYZzcwTmRqZkNZZFhTd3o4N0tYOFhDRnRDS0hRbEE?oc=5",
+   "source": "蕃新聞",
+   "time": "2026-11-24T12:17+08:00",
+   "summary": "萬里溪堰塞湖11月24日現況 水位1086.03公尺維持紅色警戒 蕃新聞",
+   "id": "fe45ba3c07",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-24T14:59+08:00"
+  },
+  "2f8f1089d3": {
+   "title": "115年11月24日 萬里溪堰塞湖現況資訊 - 林業保育署全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pdEtNZjdaX1Y3Yi1MR1pnTjFfeTJLTWFzemx2dnV4STJuazZocnpfMkY0bjZnbFlVYnprZ1R5UzhsRjNmZENNNV9vR1k0TDg?oc=5",
+   "source": "林業保育署全球資訊網",
+   "time": "2026-11-24T09:38+08:00",
+   "summary": "115年11月24日 萬里溪堰塞湖現況資訊 林業保育署全球資訊網",
+   "id": "2f8f1089d3",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-24T14:59+08:00"
+  },
+  "6e7e4730e2": {
+   "title": "115年11月23日 萬里溪堰塞湖現況資訊 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQUlMYzRvWEE3ZUs1cTZMRUh6RGkxelllblpoZE9pRUhKa3ppb1g0LUFxck1fZ2hmSUFBSzh3djFfTnhtWnpWT1RoOU84M0pZOHc?oc=5",
+   "source": "蕃新聞",
+   "time": "2026-11-23T10:41+08:00",
+   "summary": "115年11月23日 萬里溪堰塞湖現況資訊 蕃新聞",
+   "id": "6e7e4730e2",
+   "kind": "official",
+   "keyword": "",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ],
+   "status": "candidate",
+   "fetchedAt": "2026-11-24T14:59+08:00"
+  },
+  "0cdf412d05": {
+   "title": "行政院致贈感謝狀肯定慈濟堰塞湖救災 證嚴法師：「救災需要大家一起投入」 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82aERRcUczRzdGN19YSDRGWFJQTTJob19ZZTlHc3BmMmFZSmhmUTVVeGl3TGZLcDhhNmZ5Yk9aNThiREhiQ1RFNHhGT1NYNGhtZVE?oc=5",
+   "source": "蕃新聞",
+   "time": "2026-11-24T13:15+08:00",
+   "summary": "行政院致贈感謝狀肯定慈濟堰塞湖救災 證嚴法師：「救災需要大家一起投入」 蕃新聞",
+   "id": "0cdf412d05",
+   "kind": "official",
+   "keyword": "",
+   "matches": [],
+   "status": "unmatched",
+   "fetchedAt": "2026-11-24T14:59+08:00"
   }
  },
- "updatedAt": "2026-11-22T11:15+08:00"
+ "updatedAt": "2026-11-24T14:59+08:00"
 }
