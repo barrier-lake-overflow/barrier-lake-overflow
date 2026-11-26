@@ -1,5 +1,77 @@
 [
  {
+  "startedAt": "2026-11-26T13:08+08:00",
+  "finishedAt": "2026-11-26T13:09+08:00",
+  "minutes": 1.0,
+  "steps": [
+   {
+    "name": "inventory",
+    "status": "ok",
+    "seconds": 5.2
+   },
+   {
+    "name": "alerts",
+    "status": "ok",
+    "seconds": 1.3
+   },
+   {
+    "name": "gee-login",
+    "status": "ok",
+    "seconds": 1.5
+   },
+   {
+    "name": "rain",
+    "status": "ok",
+    "seconds": 7.3
+   },
+   {
+    "name": "risk",
+    "status": "ok",
+    "seconds": 5.2
+   },
+   {
+    "name": "watchlist",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "sentinel",
+    "status": "ok",
+    "seconds": 0.9
+   },
+   {
+    "name": "passrain",
+    "status": "ok",
+    "seconds": 6.1
+   },
+   {
+    "name": "basemap",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "optical",
+    "status": "ok",
+    "seconds": 56.1
+   },
+   {
+    "name": "passes",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "news",
+    "status": "ok",
+    "seconds": 0.8
+   },
+   {
+    "name": "build",
+    "status": "ok",
+    "seconds": 0.4
+   }
+  ]
+ },
+ {
   "startedAt": "2026-11-24T14:58+08:00",
   "finishedAt": "2026-11-24T14:59+08:00",
   "minutes": 1.0,
@@ -1915,35 +1987,6 @@
     "name": "news",
     "status": "ok",
     "seconds": 0.6
-   },
-   {
-    "name": "build",
-    "status": "ok",
-    "seconds": 0.2
-   }
-  ]
- },
- {
-  "startedAt": "2026-10-12T10:36+08:00",
-  "finishedAt": "2026-10-12T10:36+08:00",
-  "minutes": 0.0,
-  "steps": [
-   {
-    "name": "inventory",
-    "status": "skipped"
-   },
-   {
-    "name": "alerts",
-    "status": "skipped"
-   },
-   {
-    "name": "watchlist",
-    "status": "skipped"
-   },
-   {
-    "name": "news",
-    "status": "ok",
-    "seconds": 1.3
    },
    {
     "name": "build",

@@ -93619,8 +93619,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-24T14:59+08:00",
+   "checkedAt": "2026-11-26T13:08+08:00",
    "scenes": [
+    {
+     "time": "2026-11-25T10:41+08:00",
+     "sensor": "Sentinel-2C",
+     "clearPct": 0
+    },
     {
      "time": "2026-11-20T10:41+08:00",
      "sensor": "Sentinel-2B",
@@ -93690,18 +93695,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-13T10:20+08:00",
      "sensor": "Landsat 8",
      "clearPct": 100
-    },
-    {
-     "time": "2026-10-11T10:41+08:00",
-     "sensor": "Sentinel-2B",
-     "clearPct": 81
     }
    ],
    "next": [
-    {
-     "date": "2026-11-25",
-     "sensor": "Sentinel-2C"
-    },
     {
      "date": "2026-11-27",
      "sensor": "Sentinel-2A"
@@ -93733,13 +93729,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-25",
-    "time": null,
-    "sensor": "Sentinel-2C",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-27",
     "time": null,
@@ -94003,15 +93992,7 @@ window.EVENT_SCENARIOS = [
       "nextRecheck": "10/17",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
-      "optical": [
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
-       }
-      ]
+      "optical": []
      }
     ]
    },
@@ -94106,11 +94087,6 @@ window.EVENT_SCENARIOS = [
         "text": "10/11 05:51 SAR 新增水體 1.10 公頃（證據強度 B 級）"
        },
        {
-        "kind": "optical_auto",
-        "status": "support",
-        "text": "光學自動判讀 10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
-       },
-       {
         "kind": "river",
         "status": "support",
         "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
@@ -94143,7 +94119,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/11），尚待人工打開影像確認"
+        "text": "光學影像：尚未調閱（颱風期間多雲，雲散後可調 Sentinel-2）"
        },
        {
         "kind": "exposure",
@@ -94176,7 +94152,6 @@ window.EVENT_SCENARIOS = [
       ],
       "rulesFired": [
        "persistence.pending",
-       "optical_auto.water",
        "spatial.on_river",
        "spatial.landslide",
        "history.nearby",
@@ -94206,13 +94181,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -94311,7 +94279,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -94346,7 +94314,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -94409,13 +94377,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -94514,7 +94475,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -94549,7 +94510,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -94626,13 +94587,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -94731,7 +94685,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -94766,7 +94720,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -94843,13 +94797,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -94970,7 +94917,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95006,7 +94953,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95098,13 +95045,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -95225,7 +95165,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95261,7 +95201,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95360,13 +95300,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      }
@@ -95487,7 +95420,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95523,7 +95456,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95622,13 +95555,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -95945,7 +95871,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95976,7 +95902,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -96088,13 +96014,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -96425,7 +96344,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -96456,7 +96375,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -96568,13 +96487,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -96904,7 +96816,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -96935,7 +96847,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -97075,13 +96987,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -97439,7 +97344,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -97470,7 +97375,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -97610,13 +97515,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -97988,7 +97886,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -98019,7 +97917,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -98173,13 +98071,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -98565,7 +98456,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -98596,7 +98487,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -98757,13 +98648,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -99156,7 +99040,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -99187,7 +99071,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -99355,13 +99239,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -99761,7 +99638,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -99792,7 +99669,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -99976,13 +99853,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -100424,7 +100294,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -100455,7 +100325,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -100658,13 +100528,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -101120,7 +100983,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -101151,7 +101014,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -101354,13 +101217,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -101816,7 +101672,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -101846,7 +101702,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13、10/11），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -101972,6 +101828,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -102068,13 +101931,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "water",
         "clearPct": 100,
         "waterPct": 99
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 100
        }
       ]
      },
@@ -102300,6 +102156,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -102409,8 +102272,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-24T14:59+08:00",
+   "checkedAt": "2026-11-26T13:08+08:00",
    "scenes": [
+    {
+     "time": "2026-11-25T10:41+08:00",
+     "sensor": "Sentinel-2C",
+     "clearPct": 2
+    },
     {
      "time": "2026-11-20T10:41+08:00",
      "sensor": "Sentinel-2B",
@@ -102480,18 +102348,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-13T10:20+08:00",
      "sensor": "Landsat 8",
      "clearPct": 71
-    },
-    {
-     "time": "2026-10-11T10:41+08:00",
-     "sensor": "Sentinel-2B",
-     "clearPct": 3
     }
    ],
    "next": [
-    {
-     "date": "2026-11-25",
-     "sensor": "Sentinel-2C"
-    },
     {
      "date": "2026-11-27",
      "sensor": "Sentinel-2A"
@@ -102523,13 +102382,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-25",
-    "time": null,
-    "sensor": "Sentinel-2C",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-27",
     "time": null,
@@ -102806,13 +102658,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      }
@@ -103006,13 +102851,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -103403,13 +103241,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -103834,13 +103665,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -104701,13 +104525,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -105723,13 +105540,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -107000,13 +106810,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -108646,13 +108449,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -109634,13 +109430,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -111126,13 +110915,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -112681,13 +112463,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -114267,13 +114042,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -115927,13 +115695,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -117679,13 +117440,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -119803,13 +119557,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -120964,6 +120711,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -121282,6 +121036,13 @@ window.EVENT_SCENARIOS = [
       "nextRecheckOrbit": "升軌 69",
       "hindsight": [],
       "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
        {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
@@ -121639,6 +121400,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -121732,13 +121500,6 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-10-13T10:20+08:00",
         "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       },
-       {
-        "time": "2026-10-11T10:41+08:00",
-        "sensor": "Sentinel-2B",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -121981,6 +121742,13 @@ window.EVENT_SCENARIOS = [
       "nextRecheckOrbit": "升軌 69",
       "hindsight": [],
       "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
        {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
@@ -122300,6 +122068,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -122589,6 +122364,13 @@ window.EVENT_SCENARIOS = [
       "hindsight": [],
       "optical": [
        {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -122682,8 +122464,8 @@ window.EVENT_SCENARIOS = [
   "id": "live_E121301_N24571",
   "name": "大規模崩塌潛勢區 竹縣LL002（新竹縣-尖石鄉-D097）72 小時雨量 204 mm",
   "kind": "live",
-  "active": true,
-  "description": "自動監看（監看中）：大規模崩塌潛勢區 竹縣LL002（新竹縣-尖石鄉-D097）72 小時雨量 204 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
+  "active": false,
+  "description": "自動監看（已停止，2026-11-26）：大規模崩塌潛勢區 竹縣LL002（新竹縣-尖石鄉-D097）72 小時雨量 204 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
   "center": [
    121.30129,
    24.57083
@@ -123157,8 +122939,13 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-24T14:59+08:00",
+   "checkedAt": "2026-11-26T13:08+08:00",
    "scenes": [
+    {
+     "time": "2026-11-25T10:40+08:00",
+     "sensor": "Sentinel-2C",
+     "clearPct": 31
+    },
     {
      "time": "2026-11-20T10:40+08:00",
      "sensor": "Sentinel-2B",
@@ -123228,18 +123015,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-13T10:20+08:00",
      "sensor": "Landsat 8",
      "clearPct": 100
-    },
-    {
-     "time": "2026-10-11T10:40+08:00",
-     "sensor": "Sentinel-2B",
-     "clearPct": 100
     }
    ],
    "next": [
-    {
-     "date": "2026-11-25",
-     "sensor": "Sentinel-2C"
-    },
     {
      "date": "2026-11-27",
      "sensor": "Sentinel-2A"
@@ -123271,13 +123049,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-25",
-    "time": null,
-    "sensor": "Sentinel-2C",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-27",
     "time": null,
@@ -123744,8 +123515,8 @@ window.EVENT_SCENARIOS = [
   "id": "live_E121521_N24530",
   "name": "大規模崩塌潛勢區 宜縣LL001（宜蘭縣-大同鄉-T002）72 小時雨量 216 mm",
   "kind": "live",
-  "active": true,
-  "description": "自動監看（監看中）：大規模崩塌潛勢區 宜縣LL001（宜蘭縣-大同鄉-T002）72 小時雨量 216 mm；大規模崩塌潛勢區 宜縣LL002（宜蘭縣-大同鄉-F001）72 小時雨量 216 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
+  "active": false,
+  "description": "自動監看（已停止，2026-11-26）：大規模崩塌潛勢區 宜縣LL001（宜蘭縣-大同鄉-T002）72 小時雨量 216 mm；大規模崩塌潛勢區 宜縣LL002（宜蘭縣-大同鄉-F001）72 小時雨量 216 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
   "center": [
    121.52093,
    24.53031
@@ -124136,8 +123907,8 @@ window.EVENT_SCENARIOS = [
   "id": "live_E121538_N24489",
   "name": "大規模崩塌潛勢區 宜縣LL003（宜蘭縣-大同鄉-D311）72 小時雨量 315 mm",
   "kind": "live",
-  "active": true,
-  "description": "自動監看（監看中）：大規模崩塌潛勢區 宜縣LL003（宜蘭縣-大同鄉-D311）72 小時雨量 315 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
+  "active": false,
+  "description": "自動監看（已停止，2026-11-26）：大規模崩塌潛勢區 宜縣LL003（宜蘭縣-大同鄉-D311）72 小時雨量 315 mm。窗格自 2026-10-26 啟用，Sentinel-1 降軌 105＋升軌 69，事件前基準 降軌 105 6 張、升軌 69 4 張；各軌道獨立複核，參數與全清冊回放相同。",
   "center": [
    121.53808,
    24.48888
