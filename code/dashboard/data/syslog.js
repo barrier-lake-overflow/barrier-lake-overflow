@@ -2,6 +2,78 @@
 window.SYSTEM_LOG = {
  "history": [
   {
+   "startedAt": "2026-11-28T12:45+08:00",
+   "finishedAt": "2026-11-28T12:47+08:00",
+   "minutes": 2.0,
+   "steps": [
+    {
+     "name": "inventory",
+     "status": "ok",
+     "seconds": 3.5
+    },
+    {
+     "name": "alerts",
+     "status": "ok",
+     "seconds": 1.2
+    },
+    {
+     "name": "gee-login",
+     "status": "ok",
+     "seconds": 1.5
+    },
+    {
+     "name": "rain",
+     "status": "ok",
+     "seconds": 4.1
+    },
+    {
+     "name": "risk",
+     "status": "ok",
+     "seconds": 9.0
+    },
+    {
+     "name": "watchlist",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "sentinel",
+     "status": "ok",
+     "seconds": 46.7
+    },
+    {
+     "name": "passrain",
+     "status": "ok",
+     "seconds": 4.3
+    },
+    {
+     "name": "basemap",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "optical",
+     "status": "ok",
+     "seconds": 28.1
+    },
+    {
+     "name": "passes",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "news",
+     "status": "ok",
+     "seconds": 0.7
+    },
+    {
+     "name": "build",
+     "status": "ok",
+     "seconds": 0.5
+    }
+   ]
+  },
+  {
    "startedAt": "2026-11-26T13:08+08:00",
    "finishedAt": "2026-11-26T13:09+08:00",
    "minutes": 1.0,
@@ -1939,73 +2011,12 @@ window.SYSTEM_LOG = {
      "seconds": 1.0
     }
    ]
-  },
-  {
-   "startedAt": "2026-10-12T10:38+08:00",
-   "finishedAt": "2026-10-12T10:38+08:00",
-   "minutes": 0.0,
-   "steps": [
-    {
-     "name": "inventory",
-     "status": "ok",
-     "seconds": 3.5
-    },
-    {
-     "name": "alerts",
-     "status": "ok",
-     "seconds": 1.0
-    },
-    {
-     "name": "gee-login",
-     "status": "ok",
-     "seconds": 1.3
-    },
-    {
-     "name": "rain",
-     "status": "ok",
-     "seconds": 3.8
-    },
-    {
-     "name": "risk",
-     "status": "ok",
-     "seconds": 4.1
-    },
-    {
-     "name": "watchlist",
-     "status": "ok",
-     "seconds": 0.0
-    },
-    {
-     "name": "sentinel",
-     "status": "ok",
-     "seconds": 0.6
-    },
-    {
-     "name": "passrain",
-     "status": "ok",
-     "seconds": 4.3
-    },
-    {
-     "name": "news",
-     "status": "ok",
-     "seconds": 0.6
-    },
-    {
-     "name": "build",
-     "status": "ok",
-     "seconds": 0.2
-    }
-   ]
   }
  ],
  "lastRun": {
-  "startedAt": "2026-11-26T13:08+08:00",
-  "totalLines": 552,
+  "startedAt": "2026-11-28T12:45+08:00",
+  "totalLines": 559,
   "lines": [
-   "  9/20 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 9/8 的候選",
-   "  9/24 10:21  高 0／中 0／低 0  新一期光學（Landsat 8）晴空影像偵測＋複核 9/18 的候選",
-   "  9/26 18:01  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 9/20 的候選",
-   "  10/2 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 9/26 的候選",
    "  10/3 10:41  高 0／中 0／低 0  新一期光學（Sentinel-2A）晴空影像偵測＋複核 9/24 的候選",
    "  10/8 18:01  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 10/2 的候選",
    "  10/14 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 10/8 的候選",
@@ -2273,6 +2284,7 @@ window.SYSTEM_LOG = {
    "  11/16 05:51  高 1／中 0／低 1  新一期 SAR 全幅偵測＋複核 11/10 的候選",
    "  11/17 10:41  高 1／中 0／低 1  新一期光學（Sentinel-2A）晴空影像偵測＋複核 11/5 的候選",
    "  11/19 18:00  高 1／中 0／低 1  新一期 SAR 全幅偵測＋複核 11/7 的候選",
+   "  11/28 05:51  高 1／中 0／低 1  新一期 SAR 全幅偵測＋複核 11/16 的候選",
    "情境 live_E121298_N23701（花蓮馬太鞍溪）",
    "  10/11 05:51  高 0／中 1／低 0  新一期 SAR 全幅偵測",
    "  10/13 10:20  高 0／中 1／低 0  新一期光學（Landsat 8）晴空影像偵測",
@@ -2290,6 +2302,7 @@ window.SYSTEM_LOG = {
    "  11/16 05:51  高 0／中 3／低 3  新一期 SAR 全幅偵測＋複核 11/10 的候選",
    "  11/17 10:41  高 0／中 4／低 2  新一期光學（Sentinel-2A）晴空影像偵測＋複核 11/5 的候選",
    "  11/19 18:00  高 0／中 4／低 2  新一期 SAR 全幅偵測＋複核 11/7 的候選",
+   "  11/28 05:51  高 0／中 4／低 2  新一期 SAR 全幅偵測＋複核 11/16 的候選",
    "情境 live_E121301_N24571（大規模崩塌潛勢區 竹縣LL002（新竹縣-尖石鄉-D097）72 小時雨量 204 mm）",
    "  10/21 10:20  高 0／中 0／低 0  新一期光學（Landsat 9）晴空影像偵測",
    "  10/21 10:40  高 0／中 0／低 0  新一期光學（Sentinel-2B）晴空影像偵測＋複核 10/21 的候選",
@@ -2332,6 +2345,8 @@ window.SYSTEM_LOG = {
    "  11/16 05:51  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 11/10 的候選",
    "  11/17 10:40  高 0／中 0／低 0  新一期光學（Sentinel-2A）晴空影像偵測＋複核 11/10 的候選",
    "  11/19 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 11/7 的候選",
+   "  11/22 10:20  高 0／中 0／低 0  新一期光學（Landsat 9）晴空影像偵測＋複核 11/17 的候選",
+   "  11/28 05:51  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 11/16 的候選",
    "情境 live_E121521_N24530（大規模崩塌潛勢區 宜縣LL001（宜蘭縣-大同鄉-T002）72 小時雨量 216 mm）",
    "  10/21 10:20  高 0／中 0／低 0  新一期光學（Landsat 9）晴空影像偵測",
    "  10/23 05:51  高 0／中 0／低 0  新一期 SAR 全幅偵測",

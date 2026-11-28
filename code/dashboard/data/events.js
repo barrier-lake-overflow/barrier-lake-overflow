@@ -93619,11 +93619,16 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-26T13:08+08:00",
+   "checkedAt": "2026-11-28T12:46+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:41+08:00",
      "sensor": "Sentinel-2C",
+     "clearPct": 0
+    },
+    {
+     "time": "2026-11-22T10:20+08:00",
+     "sensor": "Landsat 9",
      "clearPct": 0
     },
     {
@@ -93690,18 +93695,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-16T10:41+08:00",
      "sensor": "Sentinel-2C",
      "clearPct": 71
-    },
-    {
-     "time": "2026-10-13T10:20+08:00",
-     "sensor": "Landsat 8",
-     "clearPct": 100
     }
    ],
    "next": [
-    {
-     "date": "2026-11-27",
-     "sensor": "Sentinel-2A"
-    },
     {
      "date": "2026-11-30",
      "sensor": "Landsat 8"
@@ -93729,13 +93725,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-27",
-    "time": null,
-    "sensor": "Sentinel-2A",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-28",
     "time": "05:51",
@@ -93805,6 +93794,13 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
+   },
+   {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "升軌 69"
    }
   ],
   "opticalPasses": [],
@@ -94174,15 +94170,7 @@ window.EVENT_SCENARIOS = [
       "nextRecheck": "10/17",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
-      "optical": [
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
-       }
-      ]
+      "optical": []
      }
     ]
    },
@@ -94277,11 +94265,6 @@ window.EVENT_SCENARIOS = [
         "text": "10/11 05:51 SAR 新增水體 1.10 公頃（證據強度 B 級）"
        },
        {
-        "kind": "optical_auto",
-        "status": "support",
-        "text": "光學自動判讀 10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
-       },
-       {
         "kind": "river",
         "status": "support",
         "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
@@ -94314,7 +94297,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/13），尚待人工打開影像確認"
+        "text": "光學影像：尚未調閱（颱風期間多雲，雲散後可調 Sentinel-2）"
        },
        {
         "kind": "exposure",
@@ -94347,7 +94330,6 @@ window.EVENT_SCENARIOS = [
       ],
       "rulesFired": [
        "persistence.pending",
-       "optical_auto.water",
        "spatial.on_river",
        "spatial.landslide",
        "history.nearby",
@@ -94370,15 +94352,7 @@ window.EVENT_SCENARIOS = [
       "nextRecheck": "10/17",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
-      "optical": [
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
-       }
-      ]
+      "optical": []
      }
     ]
    },
@@ -94473,11 +94447,6 @@ window.EVENT_SCENARIOS = [
         "text": "10/11 05:51 SAR 新增水體 1.10 公頃（證據強度 B 級）"
        },
        {
-        "kind": "optical_auto",
-        "status": "support",
-        "text": "光學自動判讀 10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
-       },
-       {
         "kind": "river",
         "status": "support",
         "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
@@ -94510,7 +94479,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/13），尚待人工打開影像確認"
+        "text": "光學影像：尚未調閱（颱風期間多雲，雲散後可調 Sentinel-2）"
        },
        {
         "kind": "exposure",
@@ -94543,7 +94512,6 @@ window.EVENT_SCENARIOS = [
       ],
       "rulesFired": [
        "persistence.pending",
-       "optical_auto.water",
        "spatial.on_river",
        "spatial.landslide",
        "history.nearby",
@@ -94579,14 +94547,7 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      }
@@ -94685,7 +94646,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -94720,7 +94681,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -94789,14 +94750,7 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      }
@@ -94917,7 +94871,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -94953,7 +94907,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95030,21 +94984,14 @@ window.EVENT_SCENARIOS = [
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      }
@@ -95165,7 +95112,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95201,7 +95148,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95278,28 +95225,21 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      }
@@ -95420,7 +95360,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95456,7 +95396,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95533,28 +95473,21 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -95871,7 +95804,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -95902,7 +95835,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -95985,35 +95918,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -96344,7 +96270,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -96375,7 +96301,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -96458,35 +96384,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -96816,7 +96735,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -96847,7 +96766,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -96937,13 +96856,13 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -96958,35 +96877,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -97344,7 +97256,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -97375,7 +97287,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -97465,13 +97377,13 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -97486,35 +97398,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -97886,7 +97791,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -97917,7 +97822,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -98014,20 +97919,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -98042,35 +97947,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -98456,7 +98354,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -98487,7 +98385,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -98591,20 +98489,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -98619,35 +98517,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -99040,7 +98931,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -99071,7 +98962,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -99182,20 +99073,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -99210,35 +99101,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -99638,7 +99522,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -99669,7 +99553,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -99775,7 +99659,7 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 82
+        "waterPct": 72
        },
        {
         "time": "2026-11-10T10:41+08:00",
@@ -99796,20 +99680,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -99824,35 +99708,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -100256,14 +100133,13 @@ window.EVENT_SCENARIOS = [
         "sourceLabel": "SAR",
         "areaHectare": 1.41,
         "recheck": "pending",
-        "recheckTime": null,
+        "recheckTime": "11/28 05:51",
         "iou": null,
         "evidenceImage": null,
         "reasons": [
          "新增水體 1.41 公頃，緊貼事件前河道",
          "500 m 內偵測到崩塌 0.68 公頃（SAR 回波變化 ≥ 門檻）",
-         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
-         "僅單期影像，尚未確認多時相持續性"
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體"
         ]
        }
       ],
@@ -100294,7 +100170,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/15、11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -100325,7 +100201,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/15、11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -100443,14 +100319,14 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2A",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 95
        },
        {
         "time": "2026-11-15T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 82
+        "waterPct": 72
        },
        {
         "time": "2026-11-10T10:41+08:00",
@@ -100471,20 +100347,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -100499,35 +100375,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -100945,14 +100814,13 @@ window.EVENT_SCENARIOS = [
         "sourceLabel": "SAR",
         "areaHectare": 1.41,
         "recheck": "pending",
-        "recheckTime": null,
+        "recheckTime": "11/28 05:51",
         "iou": null,
         "evidenceImage": null,
         "reasons": [
          "新增水體 1.41 公頃，緊貼事件前河道",
          "500 m 內偵測到崩塌 0.68 公頃（SAR 回波變化 ≥ 門檻）",
-         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
-         "僅單期影像，尚未確認多時相持續性"
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體"
         ]
        }
       ],
@@ -100983,7 +100851,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -101014,7 +100882,7 @@ window.EVENT_SCENARIOS = [
       "gaps": [
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -101132,14 +101000,14 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2A",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 95
        },
        {
         "time": "2026-11-15T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 82
+        "waterPct": 72
        },
        {
         "time": "2026-11-10T10:41+08:00",
@@ -101160,20 +101028,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -101188,35 +101056,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -101513,7 +101374,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
-    "nextPass": "11/28",
+    "nextPass": "11/22",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 1,
@@ -101634,14 +101495,13 @@ window.EVENT_SCENARIOS = [
         "sourceLabel": "SAR",
         "areaHectare": 1.41,
         "recheck": "pending",
-        "recheckTime": null,
+        "recheckTime": "11/28 05:51",
         "iou": null,
         "evidenceImage": null,
         "reasons": [
          "新增水體 1.41 公頃，緊貼事件前河道",
          "500 m 內偵測到崩塌 0.68 公頃（SAR 回波變化 ≥ 門檻）",
-         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
-         "僅單期影像，尚未確認多時相持續性"
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體"
         ]
        }
       ],
@@ -101672,7 +101532,7 @@ window.EVENT_SCENARIOS = [
        {
         "kind": "optical_auto",
         "status": "support",
-        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13 看得到水（未經人工確認，只會壓低、不會提高研判）"
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
        },
        {
         "kind": "river",
@@ -101702,7 +101562,7 @@ window.EVENT_SCENARIOS = [
        },
        {
         "kind": "optical",
-        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16、10/13），尚待人工打開影像確認"
+        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
        },
        {
         "kind": "exposure",
@@ -101729,7 +101589,7 @@ window.EVENT_SCENARIOS = [
         "reason": "下游聚落、道路圖層尚未串接"
        },
        {
-        "label": "持續 SAR 監測（下一期 11/28）",
+        "label": "持續 SAR 監測（下一期 11/22）",
         "reason": "追蹤湖面變化"
        },
        {
@@ -101823,13 +101683,20 @@ window.EVENT_SCENARIOS = [
       "recheckOrbits": [
        "降軌 105"
       ],
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -101846,14 +101713,14 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2A",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 95
        },
        {
         "time": "2026-11-15T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 82
+        "waterPct": 72
        },
        {
         "time": "2026-11-10T10:41+08:00",
@@ -101874,20 +101741,20 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 96
        },
        {
         "time": "2026-10-31T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 98
+        "waterPct": 97
        },
        {
         "time": "2026-10-29T10:20+08:00",
         "sensor": "Landsat 8",
         "verdict": "cloud",
-        "clearPct": 10,
+        "clearPct": 32,
         "waterPct": null
        },
        {
@@ -101902,35 +101769,28 @@ window.EVENT_SCENARIOS = [
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
+        "waterPct": 98
        },
        {
         "time": "2026-10-21T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "partial",
         "clearPct": 100,
-        "waterPct": 21
+        "waterPct": 23
        },
        {
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 92
        },
        {
         "time": "2026-10-16T10:41+08:00",
         "sensor": "Sentinel-2C",
         "verdict": "water",
         "clearPct": 100,
-        "waterPct": 100
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "water",
-        "clearPct": 100,
-        "waterPct": 99
+        "waterPct": 98
        }
       ]
      },
@@ -102151,13 +102011,838 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 1
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 1
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 1
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "partial",
+        "clearPct": 100,
+        "waterPct": 13
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 99
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "asOf": "2026-11-27T21:51:00+00:00",
+    "label": "11/28 05:51",
+    "what": "新一期 SAR 全幅偵測＋複核 11/16 的候選",
+    "since": "距觸發約 48 天",
+    "nextPass": "12/1",
+    "nextPassOrbit": "升軌 69",
+    "counts": {
+     "high": 1,
+     "medium": 0,
+     "low": 1
+    },
+    "newCount": 0,
+    "events": [
+     {
+      "id": "E1",
+      "firstSeen": "10/11 05:51",
+      "lastSeen": "11/28 05:51",
+      "lastSeenAt": "2026-11-27T21:51:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.26734,
+       23.792964
+      ],
+      "distanceFromReferenceM": 249,
+      "areaHectare": 2.03,
+      "source": "sar",
+      "sourceLabel": "SAR",
+      "sources": [
+       "sar"
+      ],
+      "areaNote": "SAR 陡坡與陰影遮罩會擋掉部分湖面，面積偏低，視為下限",
+      "lakeFloorM": 1032.0,
+      "polygonLonLat": [
+       [
+        121.26681413831703,
+        23.79331760436012
+       ],
+       [
+        121.26843110582844,
+        23.79259895213282
+       ],
+       [
+        121.26816161124322,
+        23.792239626019175
+       ],
+       [
+        121.26861076888527,
+        23.79197013143394
+       ],
+       [
+        121.26897009499892,
+        23.79214979449076
+       ],
+       [
+        121.26852093735685,
+        23.792329457547588
+       ],
+       [
+        121.26923958958415,
+        23.792688783661234
+       ],
+       [
+        121.26923958958415,
+        23.79197013143394
+       ],
+       [
+        121.26897009499892,
+        23.791790468377116
+       ],
+       [
+        121.26789211665798,
+        23.79197013143394
+       ],
+       [
+        121.26798194818639,
+        23.792419289075998
+       ],
+       [
+        121.26654464373179,
+        23.793137941303293
+       ],
+       [
+        121.26636498067496,
+        23.793676930473765
+       ],
+       [
+        121.26690396984544,
+        23.793676930473765
+       ],
+       [
+        121.26681413831703,
+        23.79331760436012
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/11 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 1.1,
+        "recheck": "persistent",
+        "recheckTime": "10/17 05:51",
+        "iou": 0.41,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 1.10 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 2.23 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.41，持續蓄水"
+        ]
+       },
+       {
+        "passTime": "10/17 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 1.81,
+        "recheck": "persistent",
+        "recheckTime": "10/23 05:51",
+        "iou": 0.7,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 1.81 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 1.57 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.70，持續蓄水"
+        ]
+       },
+       {
+        "passTime": "10/23 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 1.27,
+        "recheck": "persistent",
+        "recheckTime": "11/4 05:51",
+        "iou": 0.74,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 1.27 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 1.55 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.74，持續蓄水"
+        ]
+       },
+       {
+        "passTime": "11/4 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 1.39,
+        "recheck": "not_persistent",
+        "recheckTime": "11/10 05:51",
+        "iou": 0.26,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 1.39 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 1.30 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.26，未確認持續"
+        ]
+       },
+       {
+        "passTime": "11/16 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 1.41,
+        "recheck": "persistent",
+        "recheckTime": "11/28 05:51",
+        "iou": 0.6,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 1.41 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 0.68 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.60，持續蓄水"
+        ]
+       },
+       {
+        "passTime": "11/28 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 2.03,
+        "recheck": "pending",
+        "recheckTime": null,
+        "iou": null,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 2.03 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 2.37 公頃（SAR 回波變化 ≥ 門檻）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "僅單期影像，尚未確認多時相持續性"
+        ]
+       }
+      ],
+      "priority": "high",
+      "priorityText": "高優先",
+      "action": "建議立即查證",
+      "confidence": "中",
+      "confidenceReasons": [
+       "SAR 6 期一致",
+       "證據只有衛星自動偵測，最高到「中」；需人工看過影像、他單位成果或現地證據才能到「高」"
+      ],
+      "persistence": "confirmed",
+      "persistenceText": "已確認持續",
+      "grade": "A",
+      "scale": "中",
+      "summary": "E1 值得優先查證：5 項證據一致（SAR 新增水體、跨期持續、貼河道、附近崩塌、面積擴大）；光學自動判讀看得到水但還沒人工確認，也缺少現地證據，建議下一步 UAV 現地查證並調閱光學影像。",
+      "evidence": [
+       {
+        "kind": "sar",
+        "status": "support",
+        "text": "11/28 05:51 SAR 新增水體 2.03 公頃（證據強度 A 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "support",
+        "text": "11/28 複核同位置仍有水體（IoU 0.60），共 6 期偵測到"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "support",
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/26、10/21、10/16 看得到水（未經人工確認，只會壓低、不會提高研判）"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有 SAR 崩塌訊號 2.4 公頃"
+       },
+       {
+        "kind": "trend",
+        "status": "support",
+        "text": "面積 1.1 → 2.0 公頃，擴大中"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 1 筆堰塞湖：2024 花蓮萬里溪（3.1 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮萬里溪（2026/06/20）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動判讀（11/17、11/15、11/5、10/31、10/26、10/21、10/16），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "UAV／現地查證壩體與湖面",
+        "reason": "衛星只能看到水面，壩體高度、材料與溢流風險要現地確認"
+       },
+       {
+        "label": "調閱最新光學影像",
+        "reason": "SAR 陡坡遮罩會擋掉約四成湖面，面積偏低，需光學影像確認範圍"
+       },
+       {
+        "label": "通報主管機關（農村水保署）並評估下游保全對象",
+        "reason": "下游聚落、道路圖層尚未串接"
+       },
+       {
+        "label": "持續 SAR 監測（下一期 12/4）",
+        "reason": "追蹤湖面變化；目前面積擴大中"
+       },
+       {
+        "label": "補查形成期間雨量",
+        "reason": "確認觸發條件；目前觀測表此欄空白"
+       }
+      ],
+      "rulesFired": [
+       "persistence.confirmed",
+       "optical_auto.water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "trend.growing",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "priority.high.confirmed"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-10T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "首次出現 · 偵測到 1.10 公頃"
+       },
+       {
+        "time": "2026-10-14T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-16T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 1.81 公頃"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 1.27 公頃"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 1.39 公頃"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "miss",
+        "source": "sar",
+        "text": "複核：同位置沒有水"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 1.41 公頃"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 2.03 公頃"
+       }
+      ],
+      "recheckOrbits": [
+       "降軌 105"
+      ],
+      "nextRecheck": "12/4",
+      "nextRecheckOrbit": "降軌 105",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 95
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 72
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 96
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 97
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 32,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 98
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "partial",
+        "clearPct": 100,
+        "waterPct": 23
+       },
+       {
+        "time": "2026-10-21T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 92
+       },
+       {
+        "time": "2026-10-16T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 98
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "firstSeen": "10/21 10:41",
+      "lastSeen": "10/21 10:41",
+      "lastSeenAt": "2026-10-21T02:41:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.265397,
+       23.794892
+      ],
+      "distanceFromReferenceM": 529,
+      "areaHectare": 0.76,
+      "source": "optical",
+      "sourceLabel": "光學（Sentinel-2B）",
+      "sources": [
+       "optical"
+      ],
+      "areaNote": "光學只算晴空像元，雲遮與陡坡處不計，面積可能偏低，視為下限",
+      "lakeFloorM": 1070.0,
+      "polygonLonLat": [
+       [
+        121.26483784469197,
+        23.795293897985182
+       ],
+       [
+        121.26528700233402,
+        23.79439558270106
+       ],
+       [
+        121.26591582303291,
+        23.79439558270106
+       ],
+       [
+        121.26564632844767,
+        23.795293897985182
+       ],
+       [
+        121.26483784469197,
+        23.795293897985182
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/21 10:41",
+        "source": "optical",
+        "sourceLabel": "光學（Sentinel-2B）",
+        "areaHectare": 0.76,
+        "recheck": "not_persistent",
+        "recheckTime": "10/26 10:41",
+        "iou": 0.07,
+        "evidenceImage": null,
+        "reasons": [
+         "光學 Sentinel-2B（窗格晴空 99.9%）新增水體",
+         "新增水體 0.76 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 3.03 公頃（光學：植生消失）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.07，未確認持續"
+        ]
+       }
+      ],
+      "priority": "low",
+      "priorityText": "低優先",
+      "action": "暫時觀察",
+      "confidence": "中",
+      "confidenceReasons": [
+       "複核結果明確（IoU 0.07）",
+       "證據只有衛星自動偵測，最高到「中」"
+      ],
+      "persistence": "failed",
+      "persistenceText": "複核未持續",
+      "grade": "B",
+      "scale": "小",
+      "summary": "E2 暫時觀察：空間條件符合，但下一期複核未持續（IoU 0.07），不建議派遣任務。",
+      "evidence": [
+       {
+        "kind": "optical_det",
+        "status": "support",
+        "text": "10/21 10:41 光學（Sentinel-2B） 新增水體 0.76 公頃（證據強度 B 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "10/26 複核同位置水體 IoU 0.07，未持續"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "support",
+        "text": "光學自動判讀 10/26、10/21 看得到水（未經人工確認，只會壓低、不會提高研判）"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/15、11/5、10/31、10/29 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有植生消失（光學判為崩塌）3.0 公頃"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 1 筆堰塞湖：2024 花蓮萬里溪（3.4 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮萬里溪（2026/06/20）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動偵測（11/17、11/15、11/5、10/31、10/29、10/26、10/21），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "暫時觀察，不派遣任務",
+        "reason": "下一期複核同位置水體 IoU 0.07，未持續"
+       },
+       {
+        "label": "若同位置再次出現，重新列入待複核",
+        "reason": "跨期追蹤以 250 m 內為同一事件"
+       }
+      ],
+      "rulesFired": [
+       "persistence.failed",
+       "optical_auto.water",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "priority.low.failed"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-21T02:41:00+00:00",
+        "orbit": null,
+        "status": "hit",
+        "source": "optical",
+        "text": "首次出現 · 偵測到 0.76 公頃",
+        "sensor": "Sentinel-2B"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       }
+      ],
+      "recheckOrbits": null,
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -102272,12 +102957,17 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-26T13:08+08:00",
+   "checkedAt": "2026-11-28T12:46+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:41+08:00",
      "sensor": "Sentinel-2C",
      "clearPct": 2
+    },
+    {
+     "time": "2026-11-22T10:20+08:00",
+     "sensor": "Landsat 9",
+     "clearPct": 0
     },
     {
      "time": "2026-11-20T10:41+08:00",
@@ -102343,18 +103033,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-16T10:41+08:00",
      "sensor": "Sentinel-2C",
      "clearPct": 36
-    },
-    {
-     "time": "2026-10-13T10:20+08:00",
-     "sensor": "Landsat 8",
-     "clearPct": 71
     }
    ],
    "next": [
-    {
-     "date": "2026-11-27",
-     "sensor": "Sentinel-2A"
-    },
     {
      "date": "2026-11-30",
      "sensor": "Landsat 8"
@@ -102382,13 +103063,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-27",
-    "time": null,
-    "sensor": "Sentinel-2A",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-28",
     "time": "05:51",
@@ -102458,6 +103132,13 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
+   },
+   {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "升軌 69"
    }
   ],
   "opticalPasses": [],
@@ -102651,15 +103332,7 @@ window.EVENT_SCENARIOS = [
       "nextRecheck": "10/17",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
-      "optical": [
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       }
-      ]
+      "optical": []
      }
     ]
    },
@@ -102847,15 +103520,7 @@ window.EVENT_SCENARIOS = [
       "nextRecheck": "10/17",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
-      "optical": [
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
-       }
-      ]
+      "optical": []
      }
     ]
    },
@@ -103237,13 +103902,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -103661,13 +104319,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -104521,13 +105172,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -105536,13 +106180,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -106806,13 +107443,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -108442,13 +109072,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -109426,13 +110049,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -110911,13 +111527,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -112459,13 +113068,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -114038,13 +114640,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -115688,13 +116283,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -117436,13 +118024,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -119550,13 +120131,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -120445,7 +121019,7 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
-    "nextPass": "11/28",
+    "nextPass": "11/22",
     "nextPassOrbit": "降軌 105",
     "counts": {
      "high": 0,
@@ -120612,7 +121186,7 @@ window.EVENT_SCENARIOS = [
         "reason": "只有光學自動偵測；雲影、濕泥、新崩塌地上的積水都可能被判成水。確認是湖就記人工查證，由值班人員決定是否派遣"
        },
        {
-        "label": "排下一期 SAR 複核（11/28）",
+        "label": "排下一期 SAR 複核（11/22）",
         "reason": "雷達也看到（或有他單位成果）時，系統才會列高優先"
        },
        {
@@ -120706,13 +121280,20 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -121044,6 +121625,13 @@ window.EVENT_SCENARIOS = [
         "waterPct": null
        },
        {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
         "time": "2026-11-20T10:41+08:00",
         "sensor": "Sentinel-2B",
         "verdict": "cloud",
@@ -121294,7 +121882,7 @@ window.EVENT_SCENARIOS = [
         "reason": "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
        },
        {
-        "label": "持續 SAR 監測（下一期 11/28）",
+        "label": "持續 SAR 監測（下一期 11/22）",
         "reason": "光學確認是水再升高優先"
        },
        {
@@ -121395,13 +121983,20 @@ window.EVENT_SCENARIOS = [
       "recheckOrbits": [
        "降軌 105"
       ],
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -121496,13 +122091,6 @@ window.EVENT_SCENARIOS = [
         "verdict": "no_water",
         "clearPct": 100,
         "waterPct": 0
-       },
-       {
-        "time": "2026-10-13T10:20+08:00",
-        "sensor": "Landsat 8",
-        "verdict": "cloud",
-        "clearPct": 0,
-        "waterPct": null
        }
       ]
      },
@@ -121745,6 +122333,13 @@ window.EVENT_SCENARIOS = [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -122063,13 +122658,20 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -122359,13 +122961,2115 @@ window.EVENT_SCENARIOS = [
        }
       ],
       "recheckOrbits": null,
-      "nextRecheck": "11/28",
+      "nextRecheck": "11/22",
       "nextRecheckOrbit": "降軌 105",
       "hindsight": [],
       "optical": [
        {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-21T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "water",
+        "clearPct": 99,
+        "waterPct": 80
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "asOf": "2026-11-27T21:51:00+00:00",
+    "label": "11/28 05:51",
+    "what": "新一期 SAR 全幅偵測＋複核 11/16 的候選",
+    "since": "距觸發約 48 天",
+    "nextPass": "12/1",
+    "nextPassOrbit": "升軌 69",
+    "counts": {
+     "high": 0,
+     "medium": 4,
+     "low": 2
+    },
+    "newCount": 0,
+    "events": [
+     {
+      "id": "E5",
+      "firstSeen": "10/21 10:41",
+      "lastSeen": "11/17 10:41",
+      "lastSeenAt": "2026-11-17T02:41:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.305491,
+       23.711497
+      ],
+      "distanceFromReferenceM": 1452,
+      "areaHectare": 2.08,
+      "source": "optical",
+      "sourceLabel": "光學（Sentinel-2A）",
+      "sources": [
+       "optical"
+      ],
+      "areaNote": "光學只算晴空像元，雲遮與陡坡處不計，面積可能偏低，視為下限",
+      "lakeFloorM": 1198.0,
+      "polygonLonLat": [
+       [
+        121.30436371719323,
+        23.71237939726095
+       ],
+       [
+        121.30553152706258,
+        23.712648891846186
+       ],
+       [
+        121.30580102164782,
+        23.712199734204127
+       ],
+       [
+        121.30436371719323,
+        23.71237939726095
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/21 10:41",
+        "source": "optical",
+        "sourceLabel": "光學（Sentinel-2B）",
+        "areaHectare": 8.41,
+        "recheck": "not_persistent",
+        "recheckTime": "10/31 10:41",
+        "iou": 0.0,
+        "evidenceImage": null,
+        "reasons": [
+         "光學 Sentinel-2B（窗格晴空 52.9%）新增水體",
+         "新增水體 8.41 公頃，緊貼事件前河道",
+         "500 m 內未偵測到崩塌（光學看不到植生消失）",
+         "後續 1 期影像同位置水體 IoU 最高 0.00，未確認持續"
+        ]
+       },
+       {
+        "passTime": "11/17 10:41",
+        "source": "optical",
+        "sourceLabel": "光學（Sentinel-2A）",
+        "areaHectare": 2.08,
+        "recheck": "pending",
+        "recheckTime": null,
+        "iou": null,
+        "evidenceImage": null,
+        "reasons": [
+         "光學 Sentinel-2A（窗格晴空 86.7%）新增水體",
+         "新增水體 2.08 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 0.16 公頃（光學：植生消失）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "僅單期影像，尚未確認多時相持續性"
+        ]
+       }
+      ],
+      "priority": "medium",
+      "priorityText": "中優先",
+      "action": "建議人工確認",
+      "confidence": "中",
+      "confidenceReasons": [
+       "光學 2 期一致",
+       "證據只有衛星自動偵測，最高到「中」；需人工看過影像、他單位成果或現地證據才能到「高」"
+      ],
+      "persistence": "confirmed",
+      "persistenceText": "已確認持續",
+      "grade": "A",
+      "scale": "中",
+      "summary": "E5 需要人工確認：只有光學看到疑似水體（2 期，已確認持續），空間條件符合，但光學在新崩塌地上的濕泥、積水也會誤判；請先打開光學影像確認是湖，影像確認前暫不派遣 UAV。",
+      "evidence": [
+       {
+        "kind": "optical_det",
+        "status": "support",
+        "text": "11/17 10:41 光學（Sentinel-2A） 新增水體 2.08 公頃（證據強度 A 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "support",
+        "text": "連續 2 期在同位置偵測到"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "support",
+        "text": "光學自動判讀 11/17 看得到水（未經人工確認，只會壓低、不會提高研判）"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/5、10/21 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有植生消失（光學判為崩塌）0.2 公頃"
+       },
+       {
+        "kind": "trend",
+        "status": "context",
+        "text": "面積 8.4 → 2.1 公頃，縮小中"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 3 筆堰塞湖：2016 萬里溪（7.5 km）、2024 花蓮萬里溪（7.5 km）、2026 花蓮萬里溪（9.6 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動偵測（11/17、11/5、10/21），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "打開光學影像確認湖面",
+        "reason": "只有光學自動偵測；雲影、濕泥、新崩塌地上的積水都可能被判成水。確認是湖就記人工查證，由值班人員決定是否派遣"
+       },
+       {
+        "label": "排下一期 SAR 複核（12/1）",
+        "reason": "雷達也看到（或有他單位成果）時，系統才會列高優先"
+       },
+       {
+        "label": "影像確認前暫不派遣 UAV",
+        "reason": "先以影像確認，避免浪費現地人力"
+       },
+       {
+        "label": "補查形成期間雨量",
+        "reason": "確認觸發條件；目前觀測表此欄空白"
+       }
+      ],
+      "rulesFired": [
+       "persistence.confirmed",
+       "optical_auto.water",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "trend.shrinking",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "priority.high.confirmed",
+       "priority.capped.optical_only"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-21T02:41:00+00:00",
+        "orbit": null,
+        "status": "hit",
+        "source": "optical",
+        "text": "首次出現 · 偵測到 8.41 公頃",
+        "sensor": "Sentinel-2B"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-17T02:41:00+00:00",
+        "orbit": null,
+        "status": "hit",
+        "source": "optical",
+        "text": "偵測到 2.08 公頃",
+        "sensor": "Sentinel-2A"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       }
+      ],
+      "recheckOrbits": null,
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 70
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 39,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "firstSeen": "10/14 18:00",
+      "lastSeen": "10/14 18:00",
+      "lastSeenAt": "2026-10-14T10:00:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.30266,
+       23.695073
+      ],
+      "distanceFromReferenceM": 806,
+      "areaHectare": 0.77,
+      "source": "sar",
+      "sourceLabel": "SAR",
+      "sources": [
+       "sar"
+      ],
+      "areaNote": "SAR 陡坡與陰影遮罩會擋掉部分湖面，面積偏低，視為下限",
+      "lakeFloorM": 861.0,
+      "polygonLonLat": [
+       [
+        121.30148910828406,
+        23.695850396033148
+       ],
+       [
+        121.30202809745454,
+        23.695131743805852
+       ],
+       [
+        121.30355523343754,
+        23.69423342852173
+       ],
+       [
+        121.3032857388523,
+        23.695131743805852
+       ],
+       [
+        121.30148910828406,
+        23.695850396033148
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/14 18:00",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 0.77,
+        "recheck": "persistent",
+        "recheckTime": "10/26 18:00",
+        "iou": 0.55,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 0.77 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 3.08 公頃（SAR 回波變化 ≥ 門檻）",
+         "崩塌延伸至湖底高程（861 m）附近或以下，研判土石堵塞下游河道",
+         "後續 1 期影像同位置水體 IoU 最高 0.55，持續蓄水"
+        ]
+       }
+      ],
+      "priority": "medium",
+      "priorityText": "中優先",
+      "action": "建議人工確認",
+      "confidence": "低",
+      "confidenceReasons": [
+       "SAR與光學判讀衝突：光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
+      ],
+      "persistence": "lost",
+      "persistenceText": "持續性中斷",
+      "grade": "A",
+      "scale": "小",
+      "summary": "E2 需要人工確認：SAR多期看到疑似水體，但光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水，可能是崩塌堆積或陰影；請先打開光學影像確認，暫不派遣 UAV。",
+      "evidence": [
+       {
+        "kind": "sar",
+        "status": "support",
+        "text": "10/14 18:00 SAR 新增水體 0.77 公頃（證據強度 A 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "前期已確認蓄水，升軌 69 連續 2 期同位置未見"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/5、10/31、10/21、10/16 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有 SAR 崩塌訊號 3.1 公頃"
+       },
+       {
+        "kind": "terrain",
+        "status": "support",
+        "text": "崩塌延伸到水體下游、湖底高程（861 m）以下，符合堵塞型態"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 2 筆堰塞湖：2016 萬里溪（8.6 km）、2024 花蓮萬里溪（9.2 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動判讀（11/17、11/5、10/31、10/21、10/16），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [
+       "前期多期一致，同軌道連續兩期卻都未見：可能是潰決、排空，也可能是陰影遮罩擋掉湖面，需人工判斷。",
+       "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水：SAR看到的可能是崩塌堆積或陰影，不一定是湖。請打開光學影像確認。"
+      ],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "打開光學影像確認是否為水",
+        "reason": "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
+       },
+       {
+        "label": "持續 SAR 監測（下一期 12/1）",
+        "reason": "光學確認是水再升高優先"
+       },
+       {
+        "label": "暫不派遣 UAV",
+        "reason": "SAR偵測與光學判讀結果衝突，先以影像確認，避免浪費現地人力"
+       },
+       {
+        "label": "補查形成期間雨量",
+        "reason": "確認觸發條件；目前觀測表此欄空白"
+       }
+      ],
+      "rulesFired": [
+       "persistence.lost",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "spatial.blockage",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "conflict.sar_vs_optical_dry",
+       "priority.high.lost",
+       "priority.capped.optical_dry"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-14T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "hit",
+        "source": "sar",
+        "text": "首次出現 · 偵測到 0.77 公頃"
+       },
+       {
+        "time": "2026-10-16T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "wet",
+        "source": "sar",
+        "text": "複核：同位置仍有水（水體較小，沒列為新目標）"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       }
+      ],
+      "recheckOrbits": [
+       "升軌 69"
+      ],
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 2,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 92,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-21T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "no_water",
+        "clearPct": 90,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-16T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "firstSeen": "10/11 05:51",
+      "lastSeen": "10/17 05:51",
+      "lastSeenAt": "2026-10-16T21:51:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.302438,
+       23.700484
+      ],
+      "distanceFromReferenceM": 501,
+      "areaHectare": 0.72,
+      "source": "sar",
+      "sourceLabel": "SAR",
+      "sources": [
+       "sar"
+      ],
+      "areaNote": "SAR 陡坡與陰影遮罩會擋掉部分湖面，面積偏低，視為下限",
+      "lakeFloorM": 1004.0,
+      "polygonLonLat": [
+       [
+        121.30238742356818,
+        23.701240287737864
+       ],
+       [
+        121.30220776051135,
+        23.700970793152628
+       ],
+       [
+        121.30148910828406,
+        23.70106062468104
+       ],
+       [
+        121.30157893981247,
+        23.701330119266277
+       ],
+       [
+        121.30238742356818,
+        23.701240287737864
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/11 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 0.65,
+        "recheck": "persistent",
+        "recheckTime": "10/17 05:51",
+        "iou": 0.42,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 0.65 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 2.32 公頃（SAR 回波變化 ≥ 門檻）",
+         "崩塌延伸至湖底高程（1004 m）附近或以下，研判土石堵塞下游河道",
+         "後續 1 期影像同位置水體 IoU 最高 0.42，持續蓄水"
+        ]
+       },
+       {
+        "passTime": "10/17 05:51",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 0.72,
+        "recheck": "persistent",
+        "recheckTime": "10/23 05:51",
+        "iou": 0.56,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 0.72 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 3.40 公頃（SAR 回波變化 ≥ 門檻）",
+         "崩塌延伸至湖底高程（1004 m）附近或以下，研判土石堵塞下游河道",
+         "後續 1 期影像同位置水體 IoU 最高 0.56，持續蓄水"
+        ]
+       }
+      ],
+      "priority": "medium",
+      "priorityText": "中優先",
+      "action": "建議人工確認",
+      "confidence": "低",
+      "confidenceReasons": [
+       "SAR與光學判讀衝突：光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
+      ],
+      "persistence": "lost",
+      "persistenceText": "持續性中斷",
+      "grade": "A",
+      "scale": "小",
+      "summary": "E1 需要人工確認：SAR多期看到疑似水體，但光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水，可能是崩塌堆積或陰影；請先打開光學影像確認，暫不派遣 UAV。",
+      "evidence": [
+       {
+        "kind": "sar",
+        "status": "support",
+        "text": "10/17 05:51 SAR 新增水體 0.72 公頃（證據強度 A 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "前期已確認蓄水，降軌 105 連續 4 期同位置未見"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/5、10/31、10/21、10/16 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有 SAR 崩塌訊號 3.4 公頃"
+       },
+       {
+        "kind": "terrain",
+        "status": "support",
+        "text": "崩塌延伸到水體下游、湖底高程（1004 m）以下，符合堵塞型態"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 2 筆堰塞湖：2016 萬里溪（8.3 km）、2024 花蓮萬里溪（8.6 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動判讀（11/17、11/5、10/31、10/21、10/16），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [
+       "前期多期一致，同軌道連續兩期卻都未見：可能是潰決、排空，也可能是陰影遮罩擋掉湖面，需人工判斷。",
+       "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水：SAR看到的可能是崩塌堆積或陰影，不一定是湖。請打開光學影像確認。"
+      ],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "打開光學影像確認是否為水",
+        "reason": "光學 11/17、11/5、10/31、10/21、10/16 晴空都判為沒有水"
+       },
+       {
+        "label": "持續 SAR 監測（下一期 12/4）",
+        "reason": "光學確認是水再升高優先"
+       },
+       {
+        "label": "暫不派遣 UAV",
+        "reason": "SAR偵測與光學判讀結果衝突，先以影像確認，避免浪費現地人力"
+       },
+       {
+        "label": "補查形成期間雨量",
+        "reason": "確認觸發條件；目前觀測表此欄空白"
+       }
+      ],
+      "rulesFired": [
+       "persistence.lost",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "spatial.blockage",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "conflict.sar_vs_optical_dry",
+       "priority.high.lost",
+       "priority.capped.optical_dry"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-10T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "首次出現 · 偵測到 0.65 公頃"
+       },
+       {
+        "time": "2026-10-14T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-16T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "hit",
+        "source": "sar",
+        "text": "偵測到 0.72 公頃"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "wet",
+        "source": "sar",
+        "text": "複核：同位置仍有水（水體較小，沒列為新目標）"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       }
+      ],
+      "recheckOrbits": [
+       "降軌 105"
+      ],
+      "nextRecheck": "12/4",
+      "nextRecheckOrbit": "降軌 105",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-16T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "firstSeen": "10/14 18:00",
+      "lastSeen": "10/14 18:00",
+      "lastSeenAt": "2026-10-14T10:00:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.296941,
+       23.698486
+      ],
+      "distanceFromReferenceM": 242,
+      "areaHectare": 0.61,
+      "source": "sar",
+      "sourceLabel": "SAR",
+      "sources": [
+       "sar"
+      ],
+      "areaNote": "SAR 陡坡與陰影遮罩會擋掉部分湖面，面積偏低，視為下限",
+      "lakeFloorM": 896.0,
+      "polygonLonLat": [
+       [
+        121.29681786880664,
+        23.6992639941128
+       ],
+       [
+        121.29699753186347,
+        23.69863517341392
+       ],
+       [
+        121.29618904810775,
+        23.698365678828683
+       ],
+       [
+        121.29681786880664,
+        23.6992639941128
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/14 18:00",
+        "source": "sar",
+        "sourceLabel": "SAR",
+        "areaHectare": 0.61,
+        "recheck": "persistent",
+        "recheckTime": "10/26 18:00",
+        "iou": 0.4,
+        "evidenceImage": null,
+        "reasons": [
+         "新增水體 0.61 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 4.11 公頃（SAR 回波變化 ≥ 門檻）",
+         "崩塌延伸至湖底高程（896 m）附近或以下，研判土石堵塞下游河道",
+         "後續 1 期影像同位置水體 IoU 最高 0.40，持續蓄水"
+        ]
+       }
+      ],
+      "priority": "medium",
+      "priorityText": "中優先",
+      "action": "建議人工確認",
+      "confidence": "低",
+      "confidenceReasons": [
+       "SAR與光學判讀衝突：光學 11/17、11/5、10/31、10/16 晴空都判為沒有水"
+      ],
+      "persistence": "lost",
+      "persistenceText": "持續性中斷",
+      "grade": "A",
+      "scale": "小",
+      "summary": "E3 需要人工確認：SAR多期看到疑似水體，但光學 11/17、11/5、10/31、10/16 晴空都判為沒有水，可能是崩塌堆積或陰影；請先打開光學影像確認，暫不派遣 UAV。",
+      "evidence": [
+       {
+        "kind": "sar",
+        "status": "support",
+        "text": "10/14 18:00 SAR 新增水體 0.61 公頃（證據強度 A 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "前期已確認蓄水，升軌 69 連續 2 期同位置未見"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/5、10/31、10/16 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有 SAR 崩塌訊號 4.1 公頃"
+       },
+       {
+        "kind": "terrain",
+        "status": "support",
+        "text": "崩塌延伸到水體下游、湖底高程（896 m）以下，符合堵塞型態"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 2 筆堰塞湖：2016 萬里溪（8.9 km）、2024 花蓮萬里溪（8.8 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動判讀（11/17、11/5、10/31、10/16），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [
+       "前期多期一致，同軌道連續兩期卻都未見：可能是潰決、排空，也可能是陰影遮罩擋掉湖面，需人工判斷。",
+       "光學 11/17、11/5、10/31、10/16 晴空都判為沒有水：SAR看到的可能是崩塌堆積或陰影，不一定是湖。請打開光學影像確認。"
+      ],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "打開光學影像確認是否為水",
+        "reason": "光學 11/17、11/5、10/31、10/16 晴空都判為沒有水"
+       },
+       {
+        "label": "持續 SAR 監測（下一期 12/1）",
+        "reason": "光學確認是水再升高優先"
+       },
+       {
+        "label": "暫不派遣 UAV",
+        "reason": "SAR偵測與光學判讀結果衝突，先以影像確認，避免浪費現地人力"
+       },
+       {
+        "label": "補查形成期間雨量",
+        "reason": "確認觸發條件；目前觀測表此欄空白"
+       }
+      ],
+      "rulesFired": [
+       "persistence.lost",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "spatial.blockage",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "conflict.sar_vs_optical_dry",
+       "priority.high.lost",
+       "priority.capped.optical_dry"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-14T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "hit",
+        "source": "sar",
+        "text": "首次出現 · 偵測到 0.61 公頃"
+       },
+       {
+        "time": "2026-10-16T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "wet",
+        "source": "sar",
+        "text": "複核：同位置仍有水（水體較小，沒列為新目標）"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "miss",
+        "source": "sar",
+        "text": "同位置沒看到"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "拍攝方向不同，陰影不同，不拿來比對"
+       }
+      ],
+      "recheckOrbits": [
+       "升軌 69"
+      ],
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-16T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       }
+      ]
+     },
+     {
+      "id": "E6",
+      "firstSeen": "10/21 10:41",
+      "lastSeen": "10/21 10:41",
+      "lastSeenAt": "2026-10-21T02:41:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.298611,
+       23.706576
+      ],
+      "distanceFromReferenceM": 669,
+      "areaHectare": 3.1,
+      "source": "optical",
+      "sourceLabel": "光學（Sentinel-2B）",
+      "sources": [
+       "optical"
+      ],
+      "areaNote": "光學只算晴空像元，雲遮與陡坡處不計，面積可能偏低，視為下限",
+      "lakeFloorM": 959.0,
+      "polygonLonLat": [
+       [
+        121.2980755102044,
+        23.70689967402782
+       ],
+       [
+        121.29879416243169,
+        23.70734883166988
+       ],
+       [
+        121.29915348854533,
+        23.707169168613056
+       ],
+       [
+        121.29942298313057,
+        23.705642032630053
+       ],
+       [
+        121.2980755102044,
+        23.705372538044816
+       ],
+       [
+        121.2980755102044,
+        23.70689967402782
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/21 10:41",
+        "source": "optical",
+        "sourceLabel": "光學（Sentinel-2B）",
+        "areaHectare": 3.1,
+        "recheck": "not_persistent",
+        "recheckTime": "10/31 10:41",
+        "iou": 0.0,
+        "evidenceImage": null,
+        "reasons": [
+         "光學 Sentinel-2B（窗格晴空 52.9%）新增水體",
+         "新增水體 3.09 公頃，緊貼事件前河道",
+         "500 m 內偵測到崩塌 0.22 公頃（光學：植生消失）",
+         "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+         "後續 1 期影像同位置水體 IoU 最高 0.00，未確認持續"
+        ]
+       }
+      ],
+      "priority": "low",
+      "priorityText": "低優先",
+      "action": "暫時觀察",
+      "confidence": "中",
+      "confidenceReasons": [
+       "複核結果明確（IoU 0.00）",
+       "證據只有衛星自動偵測，最高到「中」"
+      ],
+      "persistence": "failed",
+      "persistenceText": "複核未持續",
+      "grade": "B",
+      "scale": "中",
+      "summary": "E6 暫時觀察：空間條件符合，但下一期複核未持續（IoU 0.00），不建議派遣任務。",
+      "evidence": [
+       {
+        "kind": "optical_det",
+        "status": "support",
+        "text": "10/21 10:41 光學（Sentinel-2B） 新增水體 3.10 公頃（證據強度 B 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "10/31 複核同位置水體 IoU 0.00，未持續"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "support",
+        "text": "光學自動判讀 10/21 看得到水（未經人工確認，只會壓低、不會提高研判）"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/5、10/31 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "landslide",
+        "status": "support",
+        "text": "500 m 內有植生消失（光學判為崩塌）0.2 公頃"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 3 筆堰塞湖：2016 萬里溪（8.4 km）、2024 花蓮萬里溪（7.9 km）、2026 花蓮萬里溪（9.9 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動偵測（11/17、11/5、10/31、10/21），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "暫時觀察，不派遣任務",
+        "reason": "下一期複核同位置水體 IoU 0.00，未持續"
+       },
+       {
+        "label": "若同位置再次出現，重新列入待複核",
+        "reason": "跨期追蹤以 250 m 內為同一事件"
+       }
+      ],
+      "rulesFired": [
+       "persistence.failed",
+       "optical_auto.water",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "spatial.landslide",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "priority.low.failed"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-21T02:41:00+00:00",
+        "orbit": null,
+        "status": "hit",
+        "source": "optical",
+        "text": "首次出現 · 偵測到 3.10 公頃",
+        "sensor": "Sentinel-2B"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       }
+      ],
+      "recheckOrbits": null,
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-20T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-17T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-11-15T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-10T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-06T10:20+08:00",
+        "sensor": "Landsat 9",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-05T10:40+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 1
+       },
+       {
+        "time": "2026-10-31T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "no_water",
+        "clearPct": 100,
+        "waterPct": 0
+       },
+       {
+        "time": "2026-10-29T10:20+08:00",
+        "sensor": "Landsat 8",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-28T10:41+08:00",
+        "sensor": "Sentinel-2A",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-26T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-10-21T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "verdict": "water",
+        "clearPct": 100,
+        "waterPct": 86
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "firstSeen": "10/21 10:20",
+      "lastSeen": "10/21 10:20",
+      "lastSeenAt": "2026-10-21T02:20:00+00:00",
+      "isNew": false,
+      "lonLat": [
+       121.313026,
+       23.687854
+      ],
+      "distanceFromReferenceM": 2118,
+      "areaHectare": 0.55,
+      "source": "optical",
+      "sourceLabel": "光學（Landsat 9）",
+      "sources": [
+       "optical"
+      ],
+      "areaNote": "光學只算晴空像元，雲遮與陡坡處不計，面積可能偏低，視為下限",
+      "lakeFloorM": 697.0,
+      "polygonLonLat": [
+       [
+        121.31289771239237,
+        23.688214716118136
+       ],
+       [
+        121.31352653309125,
+        23.6879452215329
+       ],
+       [
+        121.31262821780713,
+        23.68713673777719
+       ],
+       [
+        121.31289771239237,
+        23.688214716118136
+       ]
+      ],
+      "detections": [
+       {
+        "passTime": "10/21 10:20",
+        "source": "optical",
+        "sourceLabel": "光學（Landsat 9）",
+        "areaHectare": 0.55,
+        "recheck": "not_persistent",
+        "recheckTime": "10/21 10:41",
+        "iou": 0.0,
+        "evidenceImage": null,
+        "reasons": [
+         "光學 Landsat 9（窗格晴空 50.5%）新增水體",
+         "新增水體 0.55 公頃，緊貼事件前河道",
+         "500 m 內未偵測到崩塌（光學看不到植生消失）",
+         "後續 1 期影像同位置水體 IoU 最高 0.00，未確認持續"
+        ]
+       }
+      ],
+      "priority": "low",
+      "priorityText": "低優先",
+      "action": "暫時觀察",
+      "confidence": "中",
+      "confidenceReasons": [
+       "複核結果明確（IoU 0.00）",
+       "證據只有衛星自動偵測，最高到「中」"
+      ],
+      "persistence": "failed",
+      "persistenceText": "複核未持續",
+      "grade": "C",
+      "scale": "小",
+      "summary": "E4 暫時觀察：空間條件符合，但下一期複核未持續（IoU 0.00），不建議派遣任務。",
+      "evidence": [
+       {
+        "kind": "optical_det",
+        "status": "support",
+        "text": "10/21 10:20 光學（Landsat 9） 新增水體 0.55 公頃（證據強度 C 級）"
+       },
+       {
+        "kind": "persistence",
+        "status": "against",
+        "text": "10/21 複核同位置水體 IoU 0.00，未持續"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "support",
+        "text": "光學自動判讀 10/21 看得到水（未經人工確認，只會壓低、不會提高研判）"
+       },
+       {
+        "kind": "optical_auto",
+        "status": "against",
+        "text": "光學自動判讀 11/17、11/5、10/31、10/21 晴空、判為沒有水"
+       },
+       {
+        "kind": "river",
+        "status": "support",
+        "text": "緊貼事件前河道（DEM 填窪後 D8 河網）"
+       },
+       {
+        "kind": "history",
+        "status": "context",
+        "text": "10 km 內清冊另有 1 筆堰塞湖：2016 萬里溪（8.2 km）"
+       },
+       {
+        "kind": "context",
+        "status": "context",
+        "text": "清冊監測中：花蓮馬太鞍溪（2025/7/21）"
+       }
+      ],
+      "gaps": [
+       {
+        "kind": "rain",
+        "text": "形成期間雨量：尚未取得（測站值未填、衛星雨量尚未涵蓋此期）"
+       },
+       {
+        "kind": "optical",
+        "text": "光學影像：系統已自動偵測（11/17、11/5、10/31、10/21），尚待人工打開影像確認"
+       },
+       {
+        "kind": "exposure",
+        "text": "下游保全對象：尚未串接（可接 BigGIS、內政部道路與聚落圖層）"
+       },
+       {
+        "kind": "field",
+        "text": "人工查證：尚未進行"
+       }
+      ],
+      "conflicts": [],
+      "cautions": [],
+      "tasks": [
+       {
+        "label": "暫時觀察，不派遣任務",
+        "reason": "下一期複核同位置水體 IoU 0.00，未持續"
+       },
+       {
+        "label": "若同位置再次出現，重新列入待複核",
+        "reason": "跨期追蹤以 250 m 內為同一事件"
+       }
+      ],
+      "rulesFired": [
+       "persistence.failed",
+       "optical_auto.water",
+       "optical_auto.no_water",
+       "spatial.on_river",
+       "history.nearby",
+       "gap.rain",
+       "gap.optical",
+       "gap.exposure",
+       "priority.low.failed"
+      ],
+      "radar": [
+       {
+        "time": "2026-10-21T02:20:00+00:00",
+        "orbit": null,
+        "status": "hit",
+        "source": "optical",
+        "text": "首次出現 · 偵測到 0.55 公頃",
+        "sensor": "Landsat 9"
+       },
+       {
+        "time": "2026-10-22T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-10-26T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-03T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-07T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-09T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-15T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-19T10:00:00+00:00",
+        "orbit": "升軌 69",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       },
+       {
+        "time": "2026-11-27T21:51:00+00:00",
+        "orbit": "降軌 105",
+        "status": "other",
+        "source": "sar",
+        "text": "只有光學看到，雷達這期不拿來比對"
+       }
+      ],
+      "recheckOrbits": null,
+      "nextRecheck": "12/1",
+      "nextRecheckOrbit": "升軌 69",
+      "hindsight": [],
+      "optical": [
+       {
+        "time": "2026-11-25T10:41+08:00",
+        "sensor": "Sentinel-2C",
+        "verdict": "cloud",
+        "clearPct": 0,
+        "waterPct": null
+       },
+       {
+        "time": "2026-11-22T10:20+08:00",
+        "sensor": "Landsat 9",
         "verdict": "cloud",
         "clearPct": 0,
         "waterPct": null
@@ -122939,12 +125643,17 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-26T13:08+08:00",
+   "checkedAt": "2026-11-28T12:46+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:40+08:00",
      "sensor": "Sentinel-2C",
      "clearPct": 31
+    },
+    {
+     "time": "2026-11-22T10:20+08:00",
+     "sensor": "Landsat 9",
+     "clearPct": 100
     },
     {
      "time": "2026-11-20T10:40+08:00",
@@ -123010,18 +125719,9 @@ window.EVENT_SCENARIOS = [
      "time": "2026-10-16T10:40+08:00",
      "sensor": "Sentinel-2C",
      "clearPct": 100
-    },
-    {
-     "time": "2026-10-13T10:20+08:00",
-     "sensor": "Landsat 8",
-     "clearPct": 100
     }
    ],
    "next": [
-    {
-     "date": "2026-11-27",
-     "sensor": "Sentinel-2A"
-    },
     {
      "date": "2026-11-30",
      "sensor": "Landsat 8"
@@ -123049,13 +125749,6 @@ window.EVENT_SCENARIOS = [
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-27",
-    "time": null,
-    "sensor": "Sentinel-2A",
-    "kind": "optical",
-    "orbit": null
-   },
    {
     "date": "2026-11-28",
     "time": "05:51",
@@ -123125,6 +125818,13 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
+   },
+   {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "升軌 69"
    }
   ],
   "opticalPasses": [],
@@ -123499,8 +126199,38 @@ window.EVENT_SCENARIOS = [
     "label": "11/19 18:00",
     "what": "新一期 SAR 全幅偵測＋複核 11/7 的候選",
     "since": "距觸發約 39 天",
+    "nextPass": "11/22",
+    "nextPassOrbit": "降軌 105",
+    "counts": {
+     "high": 0,
+     "medium": 0,
+     "low": 0
+    },
+    "newCount": 0,
+    "events": []
+   },
+   {
+    "asOf": "2026-11-22T02:20:00+00:00",
+    "label": "11/22 10:20",
+    "what": "新一期光學（Landsat 9）晴空影像偵測＋複核 11/17 的候選",
+    "since": "距觸發約 42 天",
     "nextPass": "11/28",
     "nextPassOrbit": "降軌 105",
+    "counts": {
+     "high": 0,
+     "medium": 0,
+     "low": 0
+    },
+    "newCount": 0,
+    "events": []
+   },
+   {
+    "asOf": "2026-11-27T21:51:00+00:00",
+    "label": "11/28 05:51",
+    "what": "新一期 SAR 全幅偵測＋複核 11/16 的候選",
+    "since": "距觸發約 48 天",
+    "nextPass": "12/1",
+    "nextPassOrbit": "升軌 69",
     "counts": {
      "high": 0,
      "medium": 0,
