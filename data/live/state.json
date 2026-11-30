@@ -13,11 +13,11 @@
     "bl075": {
      "source": "inventory",
      "label": "清冊監測中：花蓮萬里溪（2026/06/20）",
-     "lastTriggeredAt": "2026-11-28T12:45+08:00"
+     "lastTriggeredAt": "2026-11-30T12:18+08:00"
     }
    },
    "active": true,
-   "lastTriggeredAt": "2026-11-28T12:45+08:00",
+   "lastTriggeredAt": "2026-11-30T12:18+08:00",
    "orbits": {
     "D105": {
      "pass": "DESCENDING",
@@ -91,7 +91,7 @@
      }
     }
    },
-   "sarCheckedAt": "2026-11-28T12:45+08:00"
+   "sarCheckedAt": "2026-11-30T12:18+08:00"
   },
   "live_E121298_N23701": {
    "id": "live_E121298_N23701",
@@ -106,11 +106,11 @@
     "bl071": {
      "source": "inventory",
      "label": "清冊監測中：花蓮馬太鞍溪（2025/7/21）",
-     "lastTriggeredAt": "2026-11-28T12:45+08:00"
+     "lastTriggeredAt": "2026-11-30T12:18+08:00"
     }
    },
    "active": true,
-   "lastTriggeredAt": "2026-11-28T12:45+08:00",
+   "lastTriggeredAt": "2026-11-30T12:18+08:00",
    "orbits": {
     "D105": {
      "pass": "DESCENDING",
@@ -184,7 +184,7 @@
      }
     }
    },
-   "sarCheckedAt": "2026-11-28T12:45+08:00"
+   "sarCheckedAt": "2026-11-30T12:18+08:00"
   },
   "live_E121345_N24564": {
    "id": "live_E121345_N24564",
@@ -199,11 +199,11 @@
     "bl068": {
      "source": "inventory",
      "label": "清冊監測中：新竹泰崗溪（2024/11/2）",
-     "lastTriggeredAt": "2026-11-28T12:45+08:00"
+     "lastTriggeredAt": "2026-11-30T12:18+08:00"
     }
    },
    "active": true,
-   "lastTriggeredAt": "2026-11-28T12:45+08:00",
+   "lastTriggeredAt": "2026-11-30T12:18+08:00",
    "orbits": {
     "D105": {
      "pass": "DESCENDING",
@@ -277,7 +277,7 @@
      }
     }
    },
-   "sarCheckedAt": "2026-11-28T12:45+08:00"
+   "sarCheckedAt": "2026-11-30T12:18+08:00"
   },
   "live_E121301_N24571": {
    "id": "live_E121301_N24571",
@@ -519,6 +519,6 @@
    "deactivatedAt": "2026-11-26T13:08+08:00"
   }
  },
- "updatedAt": "2026-11-28T12:45+08:00",
+ "updatedAt": "2026-11-30T12:18+08:00",
  "alerts": []
 }

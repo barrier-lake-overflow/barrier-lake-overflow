@@ -93619,7 +93619,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-28T12:46+08:00",
+   "checkedAt": "2026-11-30T12:18+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:41+08:00",
@@ -93721,17 +93721,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-10",
      "sensor": "Sentinel-2B"
+    },
+    {
+     "date": "2026-12-15",
+     "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-16",
+     "sensor": "Landsat 8"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-28",
-    "time": "05:51",
-    "sensor": "Sentinel-1C",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
    {
     "date": "2026-11-30",
     "time": null,
@@ -93801,6 +93802,27 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-1D",
     "kind": "sar",
     "orbit": "升軌 69"
+   },
+   {
+    "date": "2026-12-15",
+    "time": null,
+    "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-16",
+    "time": "05:51",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-16",
+    "time": null,
+    "sensor": "Landsat 8",
+    "kind": "optical",
+    "orbit": null
    }
   ],
   "opticalPasses": [],
@@ -102957,7 +102979,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-28T12:46+08:00",
+   "checkedAt": "2026-11-30T12:18+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:41+08:00",
@@ -103059,17 +103081,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-10",
      "sensor": "Sentinel-2B"
+    },
+    {
+     "date": "2026-12-15",
+     "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-16",
+     "sensor": "Landsat 8"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-28",
-    "time": "05:51",
-    "sensor": "Sentinel-1C",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
    {
     "date": "2026-11-30",
     "time": null,
@@ -103139,6 +103162,27 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-1D",
     "kind": "sar",
     "orbit": "升軌 69"
+   },
+   {
+    "date": "2026-12-15",
+    "time": null,
+    "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-16",
+    "time": "05:51",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-16",
+    "time": null,
+    "sensor": "Landsat 8",
+    "kind": "optical",
+    "orbit": null
    }
   ],
   "opticalPasses": [],
@@ -125643,7 +125687,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-11-28T12:46+08:00",
+   "checkedAt": "2026-11-30T12:18+08:00",
    "scenes": [
     {
      "time": "2026-11-25T10:40+08:00",
@@ -125745,17 +125789,18 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-10",
      "sensor": "Sentinel-2B"
+    },
+    {
+     "date": "2026-12-15",
+     "sensor": "Sentinel-2C"
+    },
+    {
+     "date": "2026-12-16",
+     "sensor": "Landsat 8"
     }
    ]
   },
   "upcoming": [
-   {
-    "date": "2026-11-28",
-    "time": "05:51",
-    "sensor": "Sentinel-1C",
-    "kind": "sar",
-    "orbit": "降軌 105"
-   },
    {
     "date": "2026-11-30",
     "time": null,
@@ -125825,6 +125870,27 @@ window.EVENT_SCENARIOS = [
     "sensor": "Sentinel-1D",
     "kind": "sar",
     "orbit": "升軌 69"
+   },
+   {
+    "date": "2026-12-15",
+    "time": null,
+    "sensor": "Sentinel-2C",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-16",
+    "time": "05:51",
+    "sensor": "Sentinel-1D",
+    "kind": "sar",
+    "orbit": "降軌 105"
+   },
+   {
+    "date": "2026-12-16",
+    "time": null,
+    "sensor": "Landsat 8",
+    "kind": "optical",
+    "orbit": null
    }
   ],
   "opticalPasses": [],

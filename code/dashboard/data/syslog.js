@@ -2,6 +2,79 @@
 window.SYSTEM_LOG = {
  "history": [
   {
+   "startedAt": "2026-11-30T12:17+08:00",
+   "finishedAt": "2026-11-30T12:18+08:00",
+   "minutes": 1.0,
+   "steps": [
+    {
+     "name": "inventory",
+     "status": "ok",
+     "seconds": 2.5
+    },
+    {
+     "name": "alerts",
+     "status": "ok",
+     "seconds": 0.6
+    },
+    {
+     "name": "gee-login",
+     "status": "ok",
+     "seconds": 1.6
+    },
+    {
+     "name": "rain",
+     "status": "ok",
+     "seconds": 6.8
+    },
+    {
+     "name": "risk",
+     "status": "ok",
+     "seconds": 9.1
+    },
+    {
+     "name": "watchlist",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "sentinel",
+     "status": "ok",
+     "seconds": 0.9
+    },
+    {
+     "name": "passrain",
+     "status": "error",
+     "seconds": 5.5,
+     "error": "EEException: Error in map(ID=0):\nDictionary.get: Dictionary does not contain key: 'hourlyPrecipRateGC'."
+    },
+    {
+     "name": "basemap",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "optical",
+     "status": "ok",
+     "seconds": 14.3
+    },
+    {
+     "name": "passes",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "news",
+     "status": "ok",
+     "seconds": 0.7
+    },
+    {
+     "name": "build",
+     "status": "ok",
+     "seconds": 0.4
+    }
+   ]
+  },
+  {
    "startedAt": "2026-11-28T12:45+08:00",
    "finishedAt": "2026-11-28T12:47+08:00",
    "minutes": 2.0,
@@ -1959,63 +2032,11 @@ window.SYSTEM_LOG = {
      "seconds": 0.2
     }
    ]
-  },
-  {
-   "startedAt": "2026-10-13T14:59+08:00",
-   "finishedAt": "2026-10-13T15:00+08:00",
-   "minutes": 1.0,
-   "steps": [
-    {
-     "name": "inventory",
-     "status": "skipped"
-    },
-    {
-     "name": "alerts",
-     "status": "skipped"
-    },
-    {
-     "name": "gee-login",
-     "status": "ok",
-     "seconds": 4.7
-    },
-    {
-     "name": "rain",
-     "status": "skipped"
-    },
-    {
-     "name": "risk",
-     "status": "skipped"
-    },
-    {
-     "name": "watchlist",
-     "status": "ok",
-     "seconds": 0.0
-    },
-    {
-     "name": "sentinel",
-     "status": "ok",
-     "seconds": 59.2
-    },
-    {
-     "name": "passrain",
-     "status": "ok",
-     "seconds": 9.1
-    },
-    {
-     "name": "news",
-     "status": "skipped"
-    },
-    {
-     "name": "build",
-     "status": "ok",
-     "seconds": 1.0
-    }
-   ]
   }
  ],
  "lastRun": {
-  "startedAt": "2026-11-28T12:45+08:00",
-  "totalLines": 559,
+  "startedAt": "2026-11-30T12:17+08:00",
+  "totalLines": 597,
   "lines": [
    "  10/3 10:41  高 0／中 0／低 0  新一期光學（Sentinel-2A）晴空影像偵測＋複核 9/24 的候選",
    "  10/8 18:01  高 0／中 0／低 0  新一期 SAR 全幅偵測＋複核 10/2 的候選",
