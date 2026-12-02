@@ -1,12 +1,12 @@
 /* 由 pipeline/daily/run.py 產生，請勿手動編輯。每日自動更新的執行狀態、監看窗格、待確認的新聞候選。 */
 window.DAILY_STATUS = {
- "startedAt": "2026-11-30T12:17+08:00",
- "finishedAt": "2026-11-30T12:18+08:00",
+ "startedAt": "2026-12-03T02:16+08:00",
+ "finishedAt": "2026-12-03T02:19+08:00",
  "steps": [
   {
    "name": "inventory",
    "status": "ok",
-   "seconds": 2.5,
+   "seconds": 4.7,
    "summary": {
     "rows": 75,
     "changed": false
@@ -15,7 +15,7 @@ window.DAILY_STATUS = {
   {
    "name": "alerts",
    "status": "ok",
-   "seconds": 0.6,
+   "seconds": 0.8,
    "summary": {
     "count": 0
    }
@@ -23,13 +23,13 @@ window.DAILY_STATUS = {
   {
    "name": "gee-login",
    "status": "ok",
-   "seconds": 1.6,
+   "seconds": 1.5,
    "summary": null
   },
   {
    "name": "rain",
    "status": "ok",
-   "seconds": 6.8,
+   "seconds": 11.6,
    "summary": {
     "苗縣LL002": {
      "h24": 2.2,
@@ -506,7 +506,7 @@ window.DAILY_STATUS = {
   {
    "name": "risk",
    "status": "ok",
-   "seconds": 9.1,
+   "seconds": 6.3,
    "summary": {
     "lakes": 71,
     "asOf": "2026-11-27T21:00+00:00"
@@ -524,7 +524,7 @@ window.DAILY_STATUS = {
   {
    "name": "sentinel",
    "status": "ok",
-   "seconds": 0.9,
+   "seconds": 52.0,
    "summary": {
     "windows": {
      "count": 3
@@ -534,7 +534,7 @@ window.DAILY_STATUS = {
   {
    "name": "passrain",
    "status": "error",
-   "seconds": 5.5,
+   "seconds": 6.5,
    "error": "EEException: Error in map(ID=0):\nDictionary.get: Dictionary does not contain key: 'hourlyPrecipRateGC'."
   },
   {
@@ -549,7 +549,7 @@ window.DAILY_STATUS = {
   {
    "name": "optical",
    "status": "ok",
-   "seconds": 14.3,
+   "seconds": 75.5,
    "summary": {
     "windows": 3
    }
@@ -568,14 +568,14 @@ window.DAILY_STATUS = {
    "status": "ok",
    "seconds": 0.7,
    "summary": {
-    "new": 6,
-    "candidates": 203
+    "new": 12,
+    "candidates": 214
    }
   },
   {
    "name": "build",
    "status": "ok",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "summary": {
     "scenarios": 30
    }
@@ -598,8 +598,8 @@ window.DAILY_STATUS = {
     "降軌 105",
     "升軌 69"
    ],
-   "lastScene": "20261127",
-   "lastOptical": "20261117",
+   "lastScene": "20261201",
+   "lastOptical": "20261130",
    "lastError": null
   },
   {
@@ -617,8 +617,8 @@ window.DAILY_STATUS = {
     "降軌 105",
     "升軌 69"
    ],
-   "lastScene": "20261127",
-   "lastOptical": "20261117",
+   "lastScene": "20261201",
+   "lastOptical": "20261130",
    "lastError": null
   },
   {
@@ -636,12 +636,262 @@ window.DAILY_STATUS = {
     "降軌 105",
     "升軌 69"
    ],
-   "lastScene": "20261127",
-   "lastOptical": "20261122",
+   "lastScene": "20261201",
+   "lastOptical": "20261130",
    "lastError": null
   }
  ],
  "newsCandidates": [
+  {
+   "id": "e3e47a24a3",
+   "time": "2026-12-02T13:36+08:00",
+   "title": "花蓮萬里溪堰塞湖有條件開放！「紅色警戒」為何仍不解除- 股市爆料同學會 - CMoney",
+   "source": "CMoney",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3bUp1RFVGbS15c2VLUE9rYW9temt5ZE43YUV4NUVZeHFIMDZhUURwWTU4ZTRuOG40ZGNKQ2FkckNZV3d4WXJjTmhJMG9MNUk1RkRPalU0YXM?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "e8e48e1316",
+   "time": "2026-12-02T12:33+08:00",
+   "title": "花蓮萬里溪堰塞湖有條件開放！「紅色警戒」為何仍不解除 - TEEPR 亮新聞",
+   "source": "TEEPR 亮新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNZ2JkZ2U3ZjB6TWlxOVBuRTRHMFY0bDVjZklPTzFyaVN6SWFzREpTSjZIRGhwU1kxZ3A4UUZreXIxN0VUbmxueWlPb0RsdzFleWtKZEE2Y3RfS1M2LU02ZW9aYlJmaVVHOXFmN2tHZFJLR1gtXzVTY0YxQVVSUnpSSm9NUVdkU0VQWXlwYjg3QTRRZ3RSdk55ckw5S1RlSkJ3NkxENkx6anRKQnJjSGJxTmhZcF9idXdZbmRSTHJYc2JHU3hWTXN1MTlDczFXOVRlUjF3bFBsWGJHZ3JobXVnYUJqLWRHalBkRTYtWTRPbXgxcVpZLVZ0aGpucXBXLUR5N3NIOHdaY1poRDVESnBhbUQ1b3ROcmQxb3RCWFhTUkQ4bmdYb1dMREFsVGNFQzR2T2diV21YdEVEZVhyOFVVNFVoUGE4RE4xV3pGSGRQQXJ3dkk1ckE?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "896868dec0",
+   "time": "2026-12-02T12:04+08:00",
+   "title": "花蓮萬里溪堰塞湖河道工程有條件開放 (圖) - Yahoo新聞",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPcEpZUVJDTlF0VHRjaDJJOGlRMnJDN1FRTTZEWHFNbzRwMWdxTXNQRG5tYVVHX0kzcWpURnEtaURudVVNdkVyalRqZnBpVzhkd0V5NnYyYXZyUWstbHpCRTIySnRjamJaYTBDWGRkYTl4LTltaHJ5UUVObm96UUwxOHo1UEJNRFpRQkN2b0N1ZkhLTDNrOXZ5VmZSS2x1X3dEOFZ1UGlMaFJsc0I3RDVJdHNDVGFpemxkeURoallTNXh0bDRERzloMlBKZ3R0NEpxMkZ1RTU3N0tyOWc2UUJmNHJVVW0tM2lFaUw5MVVKOVpaS054Q01YUV9VLTBXSEV2SmdDU0dzLVZMWGJmRklJZDB4TEtXVFVsYW5reW5XRklzSlhlVzFNZzV5b3Y?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "a32393270a",
+   "time": "2026-12-02T11:53+08:00",
+   "title": "花蓮萬里溪堰塞湖水情穩定 今起調整空拍頻率、有條件開放河道工程 - UDN",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpek1XQnpDS3NpRnRHSHppd09rMTJFcTh5TEExaS0zSGtpc19CQzJiWEFPWXQ2eWtLSEwxY2REbTA1RXJ0bnBhYWhUcTVWYzlwSU9zajR30gFWQVVfeXFMUGl6TVdCekNLc2lGdEdIeml3T2sxMkVxOHlMQTFpLTNIa2lzX0JDMmJYQU9ZdDZ5a0tITDFjZERtMDVFcnRucGFhaFRxNVZjOXBJT3NqNHc?oc=5",
+   "kind": "aerial",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "1161b4d9de",
+   "time": "2026-12-02T11:53+08:00",
+   "title": "花蓮萬里溪堰塞湖水情穩定 今起調整空拍頻率、有條件開放河道工程 - UDN",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01cDVMMG9yS1RfSHZkenFMYkZ3VEl5Y0Nody0xMXFhdEp6UHZhcF9kTmFpLVJlT01DREdxQzU2MDdlQ29oay1QbTc0NHZ1VVpHUTl0aHVn0gFWQVVfeXFMUGl6TVdCekNLc2lGdEdIeml3T2sxMkVxOHlMQTFpLTNIa2lzX0JDMmJYQU9ZdDZ5a0tITDFjZERtMDVFcnRucGFhaFRxNVZjOXBJT3NqNHc?oc=5",
+   "kind": "aerial",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "05a13389b0",
+   "time": "2026-12-02T11:24+08:00",
+   "title": "花蓮萬里溪堰塞湖水情穩定 即日起有條件開放河道工程 - 中時新聞網",
+   "source": "中時新聞網",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwSHF2RzFkN0VmLTEzTlF3eDVjNUFfZVZTbk1nVVVvbjJRb2E0ZldEcTMySExnMVhvQ0lUMW1qWVVsc3BkNjl5MXdxR1RuV2FlSmVyaVVfclJiQk9SVklLcFluYTBSSk51ZFREdnZ3?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "8e712c5185",
+   "time": "2026-12-02T10:52+08:00",
+   "title": "花蓮萬里溪堰塞湖河道工程有條件開放河道仍紅色警戒| 地方 - 中央社 CNA",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5NVo1SUZrVGN2Vm02NXJqckpianFEUjFCcnVCSUxXYmgtTGRxVW1ZTmpkS2JSYUx0cmxHVG5WZ3FNdVNGOFJiT3dpNGhWUF96eDZETWRSWWY4UGNoZU5j?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "66059db1fc",
+   "time": "2026-12-02T10:45+08:00",
+   "title": "花蓮萬里溪堰塞湖水情穩定 有條件開放日間河道工程 - 自由時報",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPYWJyTHBYc1ZMQXBRNFFpQV9VWmZxM0ZNcEJYRnZWa1lZSkRNZDdvX1BIczNrbXl4alhNNVpaelgtaFUxWWFxOXo5YmYyRGxmN0NNWEo3aDZYM3V0VGhWaVQ2SmHSAWpBVV95cUxQbEpLSDhxbXU0VzhuQkVGM0ZOVTBSSEE0azlJRGxLY2h4dHFUOHd2eHhCTUFZY2R6UndUN1VBaEN4cFZNSl9YRTJtdGlIdHdYZEpUVnVHWmNCVlNuczVKUzZzaF90YmNhR05R?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "083207cf62",
+   "time": "2026-12-02T10:45+08:00",
+   "title": "花蓮萬里溪堰塞湖水情穩定 有條件開放日間河道工程 - 自由時報",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsSktIOHFtdTRXOG5CRUYzRk5VMFJIQTRrOUlEbEtjaHh0cVQ4d3Z4eEJNQVljZHpSd1Q3VUFoQ3hwVk1KX1hFMm10aUh0d1hkSlRWdUdaY0JWU25zNUpTNnNoX3RiY2FHTlHSAWpBVV95cUxQbEpLSDhxbXU0VzhuQkVGM0ZOVTBSSEE0azlJRGxLY2h4dHFUOHd2eHhCTUFZY2R6UndUN1VBaEN4cFZNSl9YRTJtdGlIdHdYZEpUVnVHWmNCVlNuczVKUzZzaF90YmNhR05R?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "385a524bda",
+   "time": "2026-12-02T10:36+08:00",
+   "title": "萬里溪堰塞湖水情穩定 調整空拍監測頻率、有條件開放日間河道工程 - 蕃新聞",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUlRRMDlpMDdFM0pxMzNURWZ6ZXFXTHFSWFppTzZEZXBjVV9zcnRBcUNQRElJeHFQbGhwdHFTWXhzWTlxVmU3Q2xZR1c1bXhrSkE?oc=5",
+   "kind": "aerial",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
   {
    "id": "fac1f00ccb",
    "time": "2026-11-30T11:59+08:00",
@@ -723,6 +973,31 @@ window.DAILY_STATUS = {
    "title": "討論牆 | 花蓮萬里溪堰塞湖 台鐵今18時前正常行駛 - LINE TODAY",
    "source": "LINE TODAY",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQWkzVzN2azIzdTlrZjA3bDJhOWp0d2FJdHozNmxjUFFiTzZqbWt3UVNTb1lhZ3hLbU5DUHJVeWhEWmU4WHJaZ1RBdDkwZ28xZWpoT0ZlTng5Mk9XMzFCSmRVWmI?oc=5",
+   "kind": "official",
+   "matches": [
+    {
+     "scenarioId": "live_E121270_N23792",
+     "lakeId": "bl075",
+     "name": "花蓮萬里溪"
+    },
+    {
+     "scenarioId": "inv_bl065",
+     "lakeId": "bl065",
+     "name": "花蓮萬里溪（2024）"
+    },
+    {
+     "scenarioId": "inv_bl057",
+     "lakeId": "bl057",
+     "name": "萬里溪（2016）"
+    }
+   ]
+  },
+  {
+   "id": "1b44e1d527",
+   "time": "2026-11-28T15:30+08:00",
+   "title": "討論牆 | 萬里溪堰塞湖結構完整 尚無立即性破壞跡象(圖) - LINE TODAY",
+   "source": "LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HYU5IVWs4ajZWbWlkNE5aUXB2ODZqRmRUSTVua2hlcnBEdGJWeDlmWFJCaGM4VFp0bDZYdVBMa0xHdWVCZEVYSWhrbmdGamZUa2pMbXNfUHZmUWJWd2V0Tk5zdTM?oc=5",
    "kind": "official",
    "matches": [
     {
@@ -1106,283 +1381,8 @@ window.DAILY_STATUS = {
      "name": "萬里溪（2016）"
     }
    ]
-  },
-  {
-   "id": "2f8f1089d3",
-   "time": "2026-11-24T09:38+08:00",
-   "title": "115年11月24日 萬里溪堰塞湖現況資訊 - 林業保育署全球資訊網",
-   "source": "林業保育署全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pdEtNZjdaX1Y3Yi1MR1pnTjFfeTJLTWFzemx2dnV4STJuazZocnpfMkY0bjZnbFlVYnprZ1R5UzhsRjNmZENNNV9vR1k0TDg?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "6e7e4730e2",
-   "time": "2026-11-23T10:41+08:00",
-   "title": "115年11月23日 萬里溪堰塞湖現況資訊 - 蕃新聞",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQUlMYzRvWEE3ZUs1cTZMRUh6RGkxelllblpoZE9pRUhKa3ppb1g0LUFxck1fZ2hmSUFBSzh3djFfTnhtWnpWT1RoOU84M0pZOHc?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "13b738cca2",
-   "time": "2026-11-21T11:01+08:00",
-   "title": "討論牆 | 花蓮萬里溪堰塞湖清晨已溢流！水量、壩體暫穩定 空拍畫面曝 - LINE TODAY",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tWGtfSjFiTTlwNzFZQ2F4UkpRUko5OWw2Y2RfOFhXMi04UldXcktCWDdNY1Z3RmFXYzItVTFZb1hmMW84MWNvejJDWlUxcHRJcGZXNXI3WW9CTGN0MWczRC1CQXc?oc=5",
-   "kind": "aerial",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "7a5b327752",
-   "time": "2026-11-21T09:42+08:00",
-   "title": "115年11月21日 萬里溪堰塞湖現況資訊 - 蕃新聞",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUHQ2WWRiQU9PVTBHeDMwdVEyNUxmbjJMLS1BeGRid3Vld3c1X1JnajVjQThfM1JscUp3OWlWLVlySGhzclpFdGQ0ODNqSUJsNHc?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "7cbde8a7db",
-   "time": "2026-11-20T04:03+08:00",
-   "title": "討論牆 | 特搜空降邊坡 萬里溪堰塞湖衛星監測設備升級 - LINE TODAY",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YMWlnQUQ5RUlyejBpRlFiSWJYOVhWYS1xNUtIaGxucFVITkJWc25FdGZaYUc3YVJQM0JFb2x5aVJVVGJhVHBHU0ZIVEUxX2tSYWJ2VkpWMm4zdktzTlVHcmVuWVg?oc=5",
-   "kind": "satellite",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "5b056d28ba",
-   "time": "2026-11-20T01:35+08:00",
-   "title": "11月18日萬里溪堰塞湖現況 水位1,086.12公尺維持紅色警戒 - 蕃新聞",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ZzRRSnBUR0NQWUZ3c25kWWhaSE56dUNtcXlZVHpXdTJVX293LXJMRGVfQXF5bVdBWE5TS3BHeFhDTnBGS1k2VGNPdU9DQzQzaGc?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "b6d1e7022d",
-   "time": "2026-11-20T01:35+08:00",
-   "title": "11月18日萬里溪堰塞湖現況 水位1,086.12公尺維持紅色警戒 - 報新聞 Mega News",
-   "source": "報新聞 Mega News",
-   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNek9abklhaGRmX3h1R2Ntd1JnTTNlelp1VW95NVp4Q3loS0NMa1lFNF81YzEtcllPWlM2dVEzVDZtUC01V2FFV1REUXFNT0lyOHFybHZZQUMzbm1HUkd3WTR4cXExYXl3UnJGLUs4X0JZTDJrRHB2WDFQa04waFpzMFdfR1ZBeEpnWHk2TE5STU9pbzJjY2l5bkhaS2UzNzhheHpiV0dJZTlyRkdza0phZzZjWHBvOFVVdFpZaXhseDFYWmJURlVjTVJNSE5PS2Y2RUc0TmphOS1WNHd0RkxGaVpPWW13ZGZ0SmxoMmNxU3NtdEV3clMtWF9kSm5yRTItNjZYbGs2YWxTeWoxbU5QU2RrcFZqd1FSX1BoSFFRcTM5SHp3SGRIRjVHbXZINWYtMVl2U2RZcmY4MnlxYWkyUXNLcF9qNFVRSlJ1Qm9uOGRvbnZYOVJSUVhNWFMtZw?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "05f137cb37",
-   "time": "2026-11-19T10:27+08:00",
-   "title": "115年11月19日萬里溪堰塞湖現況資訊 - 蕃新聞",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84LTZTaC1HLTViZG5KVjhhOEpFb0E3MHF1V1RVbU93Ujc1THNDRENQU2l3QS0zeDhKbzhEXzQwcXhEM1RlN0doZ1RJV29HV2hwNnc?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "92ae43fe58",
-   "time": "2026-11-18T17:25+08:00",
-   "title": "十一月十八日萬里溪堰塞湖資訊 - 更生新聞網",
-   "source": "更生新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02VFpzVTN1Zjc0XzQ3Z3dJbWdxenlVQ3I2SnpvelJueGFXLW01YWZJQ01wUUxlVHlnNEF5eGtaYlo2SUVOMk44UHNR?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "5fe9a1dafd",
-   "time": "2026-11-18T14:53+08:00",
-   "title": "討論牆 | 萬里溪堰塞湖溢流時間延後 台鐵列車今18：00前全線正常行駛 - LINE TODAY",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkdTJmU3hMSjBubUljWXEwZ213dG1wdjRfVUhaSkROanF4SGJLM3lRVWhzSWxUclJmc3VPa25XX1NsamFyQ2lmekVTWWtoQUNINUpqaTRlV05YUVhSd00zelo5aVo?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
-  },
-  {
-   "id": "b81cf4e2a4",
-   "time": "2026-11-18T14:45+08:00",
-   "title": "討論牆 | 萬里溪堰塞湖紅色警戒 台鐵列車今天全線正常行駛 - LINE TODAY",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GVFRKT19BV1hYeVB1bmhGcHliUGtJbW9HTTQ5NzRUQW1ZcTRVYVJlTGo5TElTUzAzUTlNajFBSXNQTjkzOXFmVVl3WEdRNjBFR3ZDMXVvS3JjNHg3UnJuRFhidGw?oc=5",
-   "kind": "official",
-   "matches": [
-    {
-     "scenarioId": "live_E121270_N23792",
-     "lakeId": "bl075",
-     "name": "花蓮萬里溪"
-    },
-    {
-     "scenarioId": "inv_bl065",
-     "lakeId": "bl065",
-     "name": "花蓮萬里溪（2024）"
-    },
-    {
-     "scenarioId": "inv_bl057",
-     "lakeId": "bl057",
-     "name": "萬里溪（2016）"
-    }
-   ]
   }
  ],
- "newsCandidateCount": 203,
+ "newsCandidateCount": 214,
  "rainAsOf": "2026-11-27T21:00+00:00"
 };

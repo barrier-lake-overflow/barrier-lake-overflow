@@ -1,5 +1,78 @@
 [
  {
+  "startedAt": "2026-12-03T02:16+08:00",
+  "finishedAt": "2026-12-03T02:19+08:00",
+  "minutes": 3.0,
+  "steps": [
+   {
+    "name": "inventory",
+    "status": "ok",
+    "seconds": 4.7
+   },
+   {
+    "name": "alerts",
+    "status": "ok",
+    "seconds": 0.8
+   },
+   {
+    "name": "gee-login",
+    "status": "ok",
+    "seconds": 1.5
+   },
+   {
+    "name": "rain",
+    "status": "ok",
+    "seconds": 11.6
+   },
+   {
+    "name": "risk",
+    "status": "ok",
+    "seconds": 6.3
+   },
+   {
+    "name": "watchlist",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "sentinel",
+    "status": "ok",
+    "seconds": 52.0
+   },
+   {
+    "name": "passrain",
+    "status": "error",
+    "seconds": 6.5,
+    "error": "EEException: Error in map(ID=0):\nDictionary.get: Dictionary does not contain key: 'hourlyPrecipRateGC'."
+   },
+   {
+    "name": "basemap",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "optical",
+    "status": "ok",
+    "seconds": 75.5
+   },
+   {
+    "name": "passes",
+    "status": "ok",
+    "seconds": 0.0
+   },
+   {
+    "name": "news",
+    "status": "ok",
+    "seconds": 0.7
+   },
+   {
+    "name": "build",
+    "status": "ok",
+    "seconds": 0.5
+   }
+  ]
+ },
+ {
   "startedAt": "2026-11-30T12:17+08:00",
   "finishedAt": "2026-11-30T12:18+08:00",
   "minutes": 1.0,
@@ -1961,68 +2034,6 @@
     "name": "news",
     "status": "ok",
     "seconds": 0.8
-   },
-   {
-    "name": "build",
-    "status": "ok",
-    "seconds": 0.2
-   }
-  ]
- },
- {
-  "startedAt": "2026-10-14T09:56+08:00",
-  "finishedAt": "2026-10-14T09:57+08:00",
-  "minutes": 1.0,
-  "steps": [
-   {
-    "name": "inventory",
-    "status": "ok",
-    "seconds": 5.3
-   },
-   {
-    "name": "alerts",
-    "status": "ok",
-    "seconds": 1.0
-   },
-   {
-    "name": "gee-login",
-    "status": "ok",
-    "seconds": 1.7
-   },
-   {
-    "name": "rain",
-    "status": "ok",
-    "seconds": 8.9
-   },
-   {
-    "name": "risk",
-    "status": "ok",
-    "seconds": 6.8
-   },
-   {
-    "name": "watchlist",
-    "status": "ok",
-    "seconds": 0.0
-   },
-   {
-    "name": "sentinel",
-    "status": "ok",
-    "seconds": 0.5
-   },
-   {
-    "name": "passrain",
-    "status": "ok",
-    "seconds": 3.1
-   },
-   {
-    "name": "basemap",
-    "status": "ok",
-    "seconds": 0.0
-   },
-   {
-    "name": "news",
-    "status": "ok",
-    "seconds": 0.9
    },
    {
     "name": "build",

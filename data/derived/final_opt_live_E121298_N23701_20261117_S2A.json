@@ -3,7 +3,7 @@
  "sensor": "Sentinel-2A",
  "clearPct": 86.7,
  "note": "光學新增水體（pipeline/detect/optical.py）：只算晴空像元，雲遮處不計",
- "laterScenes": 0,
+ "laterScenes": 1,
  "diagnostic": {
   "preKnownPct": 100.0,
   "postClearPct": 86.8,
@@ -27,7 +27,7 @@
    "landslideNearby": true,
    "damDownstream": false,
    "persistent": false,
-   "laterScenesChecked": 0,
+   "laterScenesChecked": 1,
    "landslideAreaHectare": 0.165,
    "lakeFloorM": 1198.0,
    "waterLevelM": 1357.0,
@@ -36,7 +36,7 @@
     "新增水體 2.08 公頃，緊貼事件前河道",
     "500 m 內偵測到崩塌 0.16 公頃（光學：植生消失）",
     "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
-    "僅單期影像，尚未確認多時相持續性"
+    "後續 1 期影像同位置水體 IoU 最高 0.00，未確認持續"
    ],
    "centroidLonLat": [
     121.305491,

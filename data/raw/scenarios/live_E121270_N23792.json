@@ -29,10 +29,10 @@
       "label": "升軌 69",
       "satellite": "S1D",
       "cycleDays": 12,
-      "last": "2026-11-19T18:00+08:00"
+      "last": "2026-12-01T18:00+08:00"
     }
   ],
-  "sarCheckedAt": "2026-11-30T12:18+08:00",
+  "sarCheckedAt": "2026-12-03T02:17+08:00",
   "trigger": {
     "label": "清冊監測中：花蓮萬里溪（2026/06/20）",
     "time": "2026-10-11T15:42+08:00",
@@ -156,7 +156,7 @@
     {
       "file": "final_live_E121270_N23792_A69_20261119.json",
       "time": "2026-11-19T10:00:00+00:00",
-      "recheckTime": null,
+      "recheckTime": "2026-12-01T10:00:00+00:00",
       "evidenceImage": null,
       "orbitLabel": "升軌 69"
     },
@@ -166,6 +166,13 @@
       "recheckTime": null,
       "evidenceImage": null,
       "orbitLabel": "降軌 105"
+    },
+    {
+      "file": "final_live_E121270_N23792_A69_20261201.json",
+      "time": "2026-12-01T10:00:00+00:00",
+      "recheckTime": null,
+      "evidenceImage": null,
+      "orbitLabel": "升軌 69"
     }
   ],
   "basemap": {
@@ -174,8 +181,13 @@
     "source": "Sentinel-2（Cloud Score+ 去雲）事件前合成，2026-10-11 以前；缺漏處以 Landsat 8/9 補"
   },
   "optical": {
-    "checkedAt": "2026-11-30T12:18+08:00",
+    "checkedAt": "2026-12-03T02:18+08:00",
     "scenes": [
+      {
+        "time": "2026-11-30T10:41+08:00",
+        "sensor": "Sentinel-2B",
+        "clearPct": 100
+      },
       {
         "time": "2026-11-25T10:41+08:00",
         "sensor": "Sentinel-2C",
@@ -245,22 +257,9 @@
         "time": "2026-10-21T10:20+08:00",
         "sensor": "Landsat 9",
         "clearPct": 100
-      },
-      {
-        "time": "2026-10-16T10:41+08:00",
-        "sensor": "Sentinel-2C",
-        "clearPct": 71
       }
     ],
     "next": [
-      {
-        "date": "2026-11-30",
-        "sensor": "Landsat 8"
-      },
-      {
-        "date": "2026-11-30",
-        "sensor": "Sentinel-2B"
-      },
       {
         "date": "2026-12-05",
         "sensor": "Sentinel-2C"
@@ -284,6 +283,10 @@
       {
         "date": "2026-12-16",
         "sensor": "Landsat 8"
+      },
+      {
+        "date": "2026-12-17",
+        "sensor": "Sentinel-2A"
       }
     ],
     "checks": [
@@ -294,6 +297,13 @@
           23.792617
         ],
         "results": [
+          {
+            "time": "2026-11-30T10:41+08:00",
+            "sensor": "Sentinel-2B",
+            "verdict": "water",
+            "clearPct": 100,
+            "waterPct": 98
+          },
           {
             "time": "2026-11-25T10:41+08:00",
             "sensor": "Sentinel-2C",
@@ -391,13 +401,6 @@
             "verdict": "water",
             "clearPct": 100,
             "waterPct": 92
-          },
-          {
-            "time": "2026-10-16T10:41+08:00",
-            "sensor": "Sentinel-2C",
-            "verdict": "water",
-            "clearPct": 100,
-            "waterPct": 98
           }
         ]
       },
@@ -408,6 +411,13 @@
           23.794935
         ],
         "results": [
+          {
+            "time": "2026-11-30T10:41+08:00",
+            "sensor": "Sentinel-2B",
+            "verdict": "no_water",
+            "clearPct": 100,
+            "waterPct": 6
+          },
           {
             "time": "2026-11-25T10:41+08:00",
             "sensor": "Sentinel-2C",
@@ -507,7 +517,7 @@
     "preStart": "2026-08-05",
     "preEnd": "2026-10-04",
     "preImages": 27,
-    "checkedAt": "2026-11-30T12:18+08:00",
+    "checkedAt": "2026-12-03T02:18+08:00",
     "scenes": [
       {
         "time": "2026-10-05T02:20+00:00",
@@ -628,6 +638,12 @@
         "sensor": "Sentinel-2C",
         "clearPct": 0,
         "usable": false
+      },
+      {
+        "time": "2026-11-30T02:41+00:00",
+        "sensor": "Sentinel-2B",
+        "clearPct": 100,
+        "usable": true
       }
     ],
     "passes": [
@@ -714,12 +730,22 @@
       {
         "file": "final_opt_live_E121270_N23792_20261117_S2A.json",
         "time": "2026-11-17T02:41+00:00",
-        "recheckTime": null,
+        "recheckTime": "2026-11-30T02:41+00:00",
         "evidenceImage": null,
         "source": "optical",
         "sensor": "Sentinel-2A",
         "clearPct": 99.8,
         "orbitLabel": "光學 Sentinel-2A 20261117"
+      },
+      {
+        "file": "final_opt_live_E121270_N23792_20261130_S2B.json",
+        "time": "2026-11-30T02:41+00:00",
+        "recheckTime": null,
+        "evidenceImage": null,
+        "source": "optical",
+        "sensor": "Sentinel-2B",
+        "clearPct": 100,
+        "orbitLabel": "光學 Sentinel-2B 20261130"
       }
     ]
   }

@@ -1,0 +1,57 @@
+{
+  "lakeId": "live_E121270_N23792_A69",
+  "synthetic": false,
+  "source": "Sentinel-1 GRD σ⁰ VV（Google Earth Engine 匯出），非合成資料",
+  "orbit": "ASCENDING",
+  "analysisWindowKm": 4.0,
+  "cellSizeM": [
+    9.15,
+    10.0
+  ],
+  "pre": {
+    "date": "事件前中位數",
+    "method": "sar_fixed",
+    "threshold": -18.0,
+    "pixel_count": 3839,
+    "area_m2": 351277.7,
+    "area_hectare": 35.128
+  },
+  "post": {
+    "date": "post 2026-12-01 10:00 UTC",
+    "method": "sar_fixed",
+    "threshold": -18.0,
+    "pixel_count": 4603,
+    "area_m2": 421185.6,
+    "area_hectare": 42.119
+  },
+  "newWaterTotalAreaHectare": 4.392,
+  "landslide": {
+    "date": "post 2026-12-01 10:00 UTC",
+    "method": "sar_log_ratio",
+    "threshold_db": 3.0,
+    "pixel_count": 2342,
+    "increase_pixels": 335,
+    "decrease_pixels": 2007,
+    "components": 121,
+    "area_m2": 214298.6,
+    "area_hectare": 21.43
+  },
+  "geometryMask": {
+    "layoverHectare": 60.54,
+    "shadowHectare": 19.31,
+    "excludedForWaterPct": 55.0,
+    "slopeOnlyExcludedHectare": 800.65,
+    "maxWaterSlopeDeg": 35.0,
+    "seedSlopeDeg": 20.0,
+    "seedMinAreaM2": 0.0
+  },
+  "darkNewPixelsDiagnostic": {
+    "note": "事件後背向散射低於門檻、事件前沒有的像元（遮罩前）；maskedPct 高代表湖面被遮罩擋掉",
+    "thresholdDb": -18.0,
+    "darkNewHectareBeforeMask": 38.15,
+    "maskedHectare": 25.81,
+    "maskedPct": 67.7
+  },
+  "laterScenes": 0,
+  "candidates": []
+}

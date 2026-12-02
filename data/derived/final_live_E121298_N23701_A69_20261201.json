@@ -1,0 +1,166 @@
+{
+  "lakeId": "live_E121298_N23701_A69",
+  "synthetic": false,
+  "source": "Sentinel-1 GRD σ⁰ VV（Google Earth Engine 匯出），非合成資料",
+  "orbit": "ASCENDING",
+  "analysisWindowKm": 4.0,
+  "cellSizeM": [
+    9.16,
+    10.0
+  ],
+  "pre": {
+    "date": "事件前中位數",
+    "method": "sar_fixed",
+    "threshold": -18.0,
+    "pixel_count": 4835,
+    "area_m2": 442724.8,
+    "area_hectare": 44.272
+  },
+  "post": {
+    "date": "post 2026-12-01 10:00 UTC",
+    "method": "sar_fixed",
+    "threshold": -18.0,
+    "pixel_count": 5382,
+    "area_m2": 492811.8,
+    "area_hectare": 49.281
+  },
+  "newWaterTotalAreaHectare": 4.349,
+  "landslide": {
+    "date": "post 2026-12-01 10:00 UTC",
+    "method": "sar_log_ratio",
+    "threshold_db": 3.0,
+    "pixel_count": 5980,
+    "increase_pixels": 3326,
+    "decrease_pixels": 2654,
+    "components": 167,
+    "area_m2": 547568.7,
+    "area_hectare": 54.757
+  },
+  "geometryMask": {
+    "layoverHectare": 54.45,
+    "shadowHectare": 54.16,
+    "excludedForWaterPct": 44.8,
+    "slopeOnlyExcludedHectare": 608.71,
+    "maxWaterSlopeDeg": 35.0,
+    "seedSlopeDeg": 20.0,
+    "seedMinAreaM2": 0.0
+  },
+  "darkNewPixelsDiagnostic": {
+    "note": "事件後背向散射低於門檻、事件前沒有的像元（遮罩前）；maskedPct 高代表湖面被遮罩擋掉",
+    "thresholdDb": -18.0,
+    "darkNewHectareBeforeMask": 31.38,
+    "maskedHectare": 21.09,
+    "maskedPct": 67.2
+  },
+  "laterScenes": 0,
+  "candidates": [
+    {
+      "id": "cand1",
+      "grade": "B",
+      "areaHectare": 0.531,
+      "centroidRowCol": [
+        239.8,
+        25.4
+      ],
+      "centroidXY": [
+        121.28019438959207,
+        23.696987229513397
+      ],
+      "onRiver": true,
+      "landslideNearby": true,
+      "damDownstream": true,
+      "persistent": false,
+      "laterScenesChecked": 0,
+      "landslideAreaHectare": 1.264,
+      "lakeFloorM": 1552.0,
+      "waterLevelM": 1655.0,
+      "reasons": [
+        "新增水體 0.53 公頃，緊貼事件前河道",
+        "500 m 內偵測到崩塌 1.26 公頃（SAR 回波變化 ≥ 門檻）",
+        "崩塌延伸至湖底高程（1552 m）附近或以下，研判土石堵塞下游河道",
+        "僅單期影像，尚未確認多時相持續性"
+      ],
+      "centroidLonLat": [
+        121.280194,
+        23.696987
+      ],
+      "distanceFromDamM": 1811.5,
+      "polygonLonLat": [
+        [
+          121.28091768827773,
+          23.696748711317266
+        ],
+        [
+          121.28109735133455,
+          23.696569048260443
+        ],
+        [
+          121.28082785674931,
+          23.69638938520362
+        ],
+        [
+          121.28028886757885,
+          23.696569048260443
+        ],
+        [
+          121.28091768827773,
+          23.696748711317266
+        ]
+      ]
+    },
+    {
+      "id": "cand2",
+      "grade": "C",
+      "areaHectare": 0.513,
+      "centroidRowCol": [
+        317.9,
+        340.2
+      ],
+      "centroidXY": [
+        121.30846709308035,
+        23.689979263997653
+      ],
+      "onRiver": true,
+      "landslideNearby": true,
+      "damDownstream": false,
+      "persistent": false,
+      "laterScenesChecked": 0,
+      "landslideAreaHectare": 1.941,
+      "lakeFloorM": 741.0,
+      "waterLevelM": 774.0,
+      "reasons": [
+        "新增水體 0.51 公頃，緊貼事件前河道",
+        "500 m 內偵測到崩塌 1.94 公頃（SAR 回波變化 ≥ 門檻）",
+        "但鄰近崩塌全在湖面以上坡面，未到達河床，不視為壩體",
+        "僅單期影像，尚未確認多時相持續性"
+      ],
+      "centroidLonLat": [
+        121.308467,
+        23.689979
+      ],
+      "distanceFromDamM": 1626.5,
+      "polygonLonLat": [
+        [
+          121.30867563055702,
+          23.69055033585684
+        ],
+        [
+          121.3085857990286,
+          23.690101178214782
+        ],
+        [
+          121.30813664138654,
+          23.689652020572723
+        ],
+        [
+          121.30795697832973,
+          23.690280841271605
+        ],
+        [
+          121.30867563055702,
+          23.69055033585684
+        ]
+      ]
+    }
+  ]
+}
