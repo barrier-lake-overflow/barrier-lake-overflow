@@ -2,6 +2,79 @@
 window.SYSTEM_LOG = {
  "history": [
   {
+   "startedAt": "2026-12-04T19:33+08:00",
+   "finishedAt": "2026-12-04T19:34+08:00",
+   "minutes": 1.0,
+   "steps": [
+    {
+     "name": "inventory",
+     "status": "ok",
+     "seconds": 4.6
+    },
+    {
+     "name": "alerts",
+     "status": "ok",
+     "seconds": 0.9
+    },
+    {
+     "name": "gee-login",
+     "status": "ok",
+     "seconds": 1.0
+    },
+    {
+     "name": "rain",
+     "status": "ok",
+     "seconds": 12.7
+    },
+    {
+     "name": "risk",
+     "status": "ok",
+     "seconds": 5.9
+    },
+    {
+     "name": "watchlist",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "sentinel",
+     "status": "ok",
+     "seconds": 0.8
+    },
+    {
+     "name": "passrain",
+     "status": "error",
+     "seconds": 3.1,
+     "error": "EEException: Error in map(ID=0):\nDictionary.get: Dictionary does not contain key: 'hourlyPrecipRateGC'."
+    },
+    {
+     "name": "basemap",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "optical",
+     "status": "ok",
+     "seconds": 13.7
+    },
+    {
+     "name": "passes",
+     "status": "ok",
+     "seconds": 0.0
+    },
+    {
+     "name": "news",
+     "status": "ok",
+     "seconds": 1.0
+    },
+    {
+     "name": "build",
+     "status": "ok",
+     "seconds": 0.3
+    }
+   ]
+  },
+  {
    "startedAt": "2026-12-03T02:16+08:00",
    "finishedAt": "2026-12-03T02:19+08:00",
    "minutes": 3.0,
@@ -1981,72 +2054,10 @@ window.SYSTEM_LOG = {
      "seconds": 0.2
     }
    ]
-  },
-  {
-   "startedAt": "2026-10-16T09:25+08:00",
-   "finishedAt": "2026-10-16T09:26+08:00",
-   "minutes": 1.0,
-   "steps": [
-    {
-     "name": "inventory",
-     "status": "ok",
-     "seconds": 5.5
-    },
-    {
-     "name": "alerts",
-     "status": "ok",
-     "seconds": 0.9
-    },
-    {
-     "name": "gee-login",
-     "status": "ok",
-     "seconds": 1.4
-    },
-    {
-     "name": "rain",
-     "status": "ok",
-     "seconds": 6.2
-    },
-    {
-     "name": "risk",
-     "status": "ok",
-     "seconds": 9.4
-    },
-    {
-     "name": "watchlist",
-     "status": "ok",
-     "seconds": 0.0
-    },
-    {
-     "name": "sentinel",
-     "status": "ok",
-     "seconds": 1.8
-    },
-    {
-     "name": "passrain",
-     "status": "ok",
-     "seconds": 3.6
-    },
-    {
-     "name": "basemap",
-     "status": "ok",
-     "seconds": 0.0
-    },
-    {
-     "name": "news",
-     "status": "ok",
-     "seconds": 0.8
-    },
-    {
-     "name": "build",
-     "status": "ok",
-     "seconds": 0.2
-    }
-   ]
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-03T02:16+08:00",
+  "startedAt": "2026-12-04T19:33+08:00",
   "totalLines": 606,
   "lines": [
    "  1/30 18:00  高 0／中 0／低 0  新一期 SAR 全幅偵測",

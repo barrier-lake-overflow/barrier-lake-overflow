@@ -93619,7 +93619,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-12-03T02:18+08:00",
+   "checkedAt": "2026-12-04T19:34+08:00",
    "scenes": [
     {
      "time": "2026-11-30T10:41+08:00",
@@ -93725,6 +93725,10 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-17",
      "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-20",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
@@ -93803,6 +93807,13 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-17",
     "time": null,
     "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-20",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -104506,7 +104517,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-12-03T02:18+08:00",
+   "checkedAt": "2026-12-04T19:34+08:00",
    "scenes": [
     {
      "time": "2026-11-30T10:41+08:00",
@@ -104612,6 +104623,10 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-17",
      "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-20",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
@@ -104690,6 +104705,13 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-17",
     "time": null,
     "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-20",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
@@ -131500,7 +131522,7 @@ window.EVENT_SCENARIOS = [
   },
   "aerial": [],
   "optical": {
-   "checkedAt": "2026-12-03T02:18+08:00",
+   "checkedAt": "2026-12-04T19:34+08:00",
    "scenes": [
     {
      "time": "2026-11-30T10:40+08:00",
@@ -131606,6 +131628,10 @@ window.EVENT_SCENARIOS = [
     {
      "date": "2026-12-17",
      "sensor": "Sentinel-2A"
+    },
+    {
+     "date": "2026-12-20",
+     "sensor": "Sentinel-2B"
     }
    ]
   },
@@ -131684,6 +131710,13 @@ window.EVENT_SCENARIOS = [
     "date": "2026-12-17",
     "time": null,
     "sensor": "Sentinel-2A",
+    "kind": "optical",
+    "orbit": null
+   },
+   {
+    "date": "2026-12-20",
+    "time": null,
+    "sensor": "Sentinel-2B",
     "kind": "optical",
     "orbit": null
    }
